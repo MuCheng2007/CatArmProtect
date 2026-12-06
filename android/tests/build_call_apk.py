@@ -42,7 +42,7 @@ def main():
     p.add_argument('--protected-utf',action='store_true',help='virtualize UTF string acquire/release and exception handling')
     p.add_argument('--protected-bytes',action='store_true',help='virtualize byte array elements with copy/direct release modes')
     p.add_argument("--a12",action="store_true")
-    p.add_argument("--mode",choices=["mutation","vm","ultra"],default="vm")
+    p.add_argument("--mode",choices=calls.lab.cp.PROTECTION_MODES,default="vm")
     a=p.parse_args();out=a.output.resolve()
     if a.protected_bytes and not a.protected_utf:p.error('--protected-bytes requires --protected-utf')
     if a.protected_utf and not a.protected_jni:p.error('--protected-utf requires --protected-jni')

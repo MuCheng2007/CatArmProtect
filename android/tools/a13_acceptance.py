@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Freeze A13 Mutation/VM/Ultra execution, all three APK modes and exact source."""
+"""Freeze A13 Mutation/VM execution, both APK modes and exact source."""
 import argparse
 import json
 from pathlib import Path
@@ -9,7 +9,7 @@ from a07_evidence import ROOT,source_identity,require,read,write,digest,manifest
 from a12_acceptance import verify as verify_previous_protocol
 from a07_acceptance import seal_android
 import catprotect_android as cp
-MODES=("mutation","vm","ultra")
+MODES=cp.PROTECTION_MODES
 
 REGRESSION_PATHS=['compatibility','mutation','modes','compatibility.log','mutation.log','modes.log']
 SEALED_PATHS=['regression','compatibility','compatibility.log','apks']
@@ -54,7 +54,7 @@ def verify(directory):
     require(report.get('source_identity')==child['source_identity']==identity['sha256'] and report.get('backend_sha256')==child['backend_sha256'],'A13 archived identity mismatch')
     mutation=read(directory/'regression/mutation/results.json');modes=read(directory/'regression/modes/results.json')
     require(mutation.get('source_identity')==identity and mutation.get('pass_') is True and mutation.get('assembler_cases')==1680 and mutation.get('assembler_match') is True,'A13 independent mutation reference missing')
-    require(modes.get('source_identity')==identity and modes.get('pass_') is True and modes.get('mode_images')==18 and modes.get('width_checks')==417792 and modes.get('demo_checks')==48942 and modes.get('call_runs')==6,'A13 actual three-mode execution missing')
+    require(modes.get('source_identity')==identity and modes.get('pass_') is True and modes.get('mode_images')==12 and modes.get('width_checks')==278528 and modes.get('demo_checks')==32628 and modes.get('call_runs')==4,'A13 actual two-mode execution missing')
     for mode in MODES:
         replay=read(directory/'apks'/mode/'replay.json');require(replay.get('pass_') is True and len(replay.get('records',[]))==57 and replay.get('mode')==mode,'A13 APK mode replay missing')
     return report
@@ -73,14 +73,14 @@ def main():
     require(process.returncode==0,'A13 APK/source archive admission failed: '+str(out/'compatibility.log'))
     child=read(out/'compatibility/admission.json');require(source_identity()==identity,'source/backend changed during A13 admission')
     baselines=[]
-    for mode,directory in zip(MODES,(a.mutation_android,a.vm_android,a.android)):
+    for mode,directory in zip(MODES,(a.mutation_android,a.vm_android)):
         target=out/'apks'/mode;seal_android(directory,target);replay_mode(target,mode);baselines.append(digest(target/'baseline.so'))
-    require(len(set(baselines))==1,'three APK modes did not use the same original library')
+    require(len(set(baselines))==1,'both APK modes did not use the same original library')
     require(source_identity()==identity,'source changed during mode replay')
     write(out/'manifest.json',manifest(out,SEALED_PATHS))
     result=dict(schema=1,stage='A13',status='done',software_admission_pass=True,release_eligible=False,formal_profile_enabled=False,
         source_identity=identity['sha256'],backend_sha256=child['backend_sha256'],manifest_sha256=digest(out/'manifest.json'),modes=list(MODES),
-        suite_count=35,android_java_checks=122880,payload_replays=171,assembler_cases=1680,mode_images=18,width_checks=417792,demo_checks=48942,call_runs=6,platform_decision='needs-device',next_task='A14')
+        suite_count=35,android_java_checks=81920,payload_replays=114,assembler_cases=1680,mode_images=12,width_checks=278528,demo_checks=32628,call_runs=4,platform_decision='needs-device',next_task='A14')
     write(out/'admission.json',result);verify(out);print(json.dumps(result,indent=2));print('A13_SOFTWARE_ACCEPTANCE_PASS frozen_source_and_evidence=1');return 0
 
 

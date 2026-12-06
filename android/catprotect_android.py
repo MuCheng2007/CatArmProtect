@@ -24,6 +24,7 @@ if str(ROOT) not in sys.path:
 from android.elf_metadata import DynamicMetadata, MetadataError
 BACKEND = ROOT / "build/android-native/catprotect-arm64"
 PROFILE = "integer-leaf-v1"
+PROTECTION_MODES = ("mutation", "vm")
 PAGE = 16384
 EH = struct.Struct("<16sHHIQQQIHHHHHH")
 PH = struct.Struct("<IIQQQQQQ")
@@ -203,6 +204,7 @@ def wsl_path(path):
 
 
 def emit_payload(backend, input_path, va, size, payload_va, seed, output, call_contract=None, a12=False, mode="vm", fp=False, atomic=False, hardened=False):
+    if mode not in PROTECTION_MODES:raise Rejected("unknown protection mode")
     profile = (('fp-call-lab-v2' if call_contract is not None else 'fp-leaf-lab-v2') if fp else ('integer-call-lab-v1' if call_contract is not None else PROFILE))+('+a12' if a12 else '')+('+atomic' if atomic else '')+('+hardened' if hardened else '')+('+'+mode if mode!='vm' else '')
     args = [str(input_path), hex(va), hex(size), hex(payload_va), str(seed), str(output), profile]
     if os.name == "nt":
@@ -435,7 +437,7 @@ def allocate_near(va, size, occupied):
 
 def protect_bytes(data, selections, backend, workspace, *, lab_contract_files=None,
                   legacy_backend=False, a12=False, mode="vm", fp=False, atomic=False, hardened=False):
-    if mode not in ("mutation","vm","ultra"):raise Rejected("unknown protection mode")
+    if mode not in PROTECTION_MODES:raise Rejected("unknown protection mode")
     elf = Elf(data,hardened=hardened)
     regions = elf.select(selections)
     headers = [p.copy() for p in elf.phdrs]
@@ -662,7 +664,7 @@ def main(argv=None):
     apk.add_argument("--alias", required=True)
     apk.add_argument("--password-env", required=True)
     apk.add_argument("--a12",action="store_true",help="enable integer sibling states and native fusion")
-    for command in (so,apk):command.add_argument("--mode",choices=["mutation","vm","ultra"],default="vm")
+    for command in (so,apk):command.add_argument("--mode",choices=PROTECTION_MODES,default="vm")
     so.add_argument("--a12",action="store_true",help="enable integer sibling state bridges and bounded native fusion")
     args = parser.parse_args(argv)
     try:

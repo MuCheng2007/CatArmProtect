@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""A13: prior 33 suites plus native mutation references and three-mode execution."""
+"""A13: prior 33 suites plus native mutation references and two-mode execution."""
 import argparse
 from pathlib import Path
 import re

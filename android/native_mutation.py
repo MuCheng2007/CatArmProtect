@@ -63,13 +63,10 @@ def fnv(data):
 
 def validate(metadata,blob,original,source,destination,seed):
     mode=metadata.get('protection_mode','vm')
-    expected={'vm':['arm64-vm'],'mutation':['arm64-native-mutation'],'ultra':['arm64-native-mutation','arm64-vm']}
+    expected={'vm':['arm64-native-mutation','arm64-vm'],'mutation':['arm64-native-mutation']}
     if mode not in expected:raise ValueError('unknown protection mode')
-    if 'protection_mode' not in metadata:return
+    if 'protection_mode' not in metadata:raise ValueError('missing protection mode evidence')
     if metadata['executed_passes']!=expected[mode] or metadata['mutation_live_policy']!='all-gpr-and-nzcv-live':raise ValueError('mode/pass contract mismatch')
-    if mode=='vm':
-        if metadata['mutation_rows'] or metadata['mutation_rewrites'] or metadata['mutation_output_bytes']:raise ValueError('VM mode reports mutation work')
-        return
-    fixed=mode=='ultra';code,rows,rewrites,relocations=reference(original,source,source if fixed else destination,seed,fixed)
+    fixed=mode=='vm';code,rows,rewrites,relocations=reference(original,source,source if fixed else destination,seed,fixed)
     if metadata['mutation_rows']!=rows or metadata['mutation_rewrites']!=rewrites or metadata['mutation_relocations']!=relocations or metadata['mutation_fixed_pc']!=fixed or metadata['mutation_output_bytes']!=len(code) or metadata['mutation_output_fnv64']!=fnv(code):raise ValueError('native mutation evidence mismatch')
     if mode=='mutation' and (code!=blob or metadata['native_abi_preserved'] is not True or metadata['thread_stack_guard'] is not False or metadata['bytecode_revision']!=0):raise ValueError('native mutation payload/ABI mismatch')

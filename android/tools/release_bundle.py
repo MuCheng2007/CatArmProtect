@@ -85,12 +85,12 @@ def verify_bundle(directory):
   for job in JOBS[1:]:
    proof=json.loads(z.read(job+'/results.json'));require(proof.get('pass_') is True and proof.get('source_identity')==identity,'advanced execution source mismatch: '+job)
   fp=json.loads(z.read('fp-matrix/results.json'));require(fp.get('images')==936 and 'checks=5406336' in fp.get('execution',''),'FP operation/zero-register matrix missing')
-  abi=json.loads(z.read('fp-abi/results.json'));require(abi.get('native_checks')==23040 and len(abi.get('runs',[]))==18,'FP ABI/mode matrix missing')
+  abi=json.loads(z.read('fp-abi/results.json'));require(abi.get('native_checks')==15360 and len(abi.get('runs',[]))==12,'FP ABI/mode matrix missing')
   atomic=json.loads(z.read('atomic-matrix/results.json'));require(atomic.get('images')==544 and 'messages=16000' in atomic.get('execution','') and 'litmus=16000 forbidden00=0' in atomic.get('execution',''),'atomic matrix missing')
-  hardened=json.loads(z.read('hardened/results.json'));require(len(hardened.get('runs',[]))==12 and hardened.get('qemu_bti_enforced') is True and len(hardened.get('faults',[]))==2,'hardened execution/fault matrix missing')
+  hardened=json.loads(z.read('hardened/results.json'));require(len(hardened.get('runs',[]))==6 and hardened.get('qemu_bti_enforced') is True and len(hardened.get('faults',[]))==2,'hardened execution/fault matrix missing')
   f=json.loads(z.read('unwind/protected-0-1.json'))['functions'][0];binary=z.read('unwind/protected-0-1.so');clean_payload=binary[f['payload_offset']:f['payload_offset']+f['payload_bytes']]
  with safe_zip(directory/'android.zip') as z:
-  for mode in ('mutation','vm','ultra'):
+  for mode in cp.PROTECTION_MODES:
    validate_android(json.loads(z.read(mode+'/device-results.json')))
    binding=json.loads(z.read(mode+'/source-binding.json'));require(binding['source_identity']==identity,'Android source/backend stale')
    for name,expected in binding['artifacts'].items():require(cp.sha(z.read(mode+'/'+name))==expected,'Android artifact binding mismatch')
@@ -99,7 +99,7 @@ def verify_bundle(directory):
   for name,expected in binding['artifacts'].items():require(cp.sha(z.read('extended/'+name))==expected,'extended artifact binding mismatch')
  clean=read(directory/'clean-rebuild.json');require(clean['pass_'] is True and clean['backend_sha256']==digest(directory/'catprotect-arm64'),'clean rebuild proof missing')
  require(clean.get('payload_sha256')==cp.sha(clean_payload) and clean.get('payload_bytes')==len(clean_payload),'clean replay is not bound to tested VM payload')
- metrics=read(directory/'metrics.json');require(metrics.get('source_identity')==identity and metrics.get('hardware_measured') is False and len(metrics.get('runs',[]))==6,'current software performance evidence missing')
+ metrics=read(directory/'metrics.json');require(metrics.get('source_identity')==identity and metrics.get('hardware_measured') is False and len(metrics.get('runs',[]))==5,'current software performance evidence missing')
  with safe_zip(directory/'licenses.zip') as z:require({'android/LICENSE','myvmp/LICENSE','myvmp/NOTICE','ndk/NOTICE','ndk/NOTICE.toolchain','ndk/llvm-NOTICE','ndk/sysroot-NOTICE'}==set(z.namelist()),'dependency licenses incomplete')
  require(set(a['profiles'])==set(PROFILES) and all(p.get('software_admitted') is True and p.get('release_eligible') is False for p in a['profiles'].values()),'profile gate mismatch')
  require(a.get('pending')==['real-arm64-4096','real-arm64-16384','real-business-apk-outside-current-project-scope'],'pending gate mismatch')
@@ -133,7 +133,7 @@ def measure(regression,android,identity):
  import statistics
  rows=[]
  directory=regression/'compatibility/modes/demo'
- for mode,file in [('baseline','original.so')]+[(x,x+'-0.so') for x in ('mutation','vm','ultra')]:
+ for mode,file in [('baseline','original.so')]+[(x,x+'-0.so') for x in cp.PROTECTION_MODES]:
   samples=[]
   for _ in range(5):
    begin=time.perf_counter();execution=command('qemu-aarch64','-L','/usr/aarch64-linux-gnu',directory/'loader',directory/file);samples.append(round((time.perf_counter()-begin)*1000,3))
@@ -150,7 +150,7 @@ def measure(regression,android,identity):
   for _ in range(3):
    begin=time.perf_counter();command('qemu-aarch64','-L','/usr/aarch64-linux-gnu',*[directory/x for x in argv],*tail);samples.append(round((time.perf_counter()-begin)*1000,3))
   rows.append(dict(profile=label,checks=checks,so_bytes=(directory/argv[-1]).stat().st_size,samples_ms=samples,median_ms=statistics.median(samples)))
- apk_sizes={mode:{p.name:dict(bytes=p.stat().st_size,sha256=digest(p)) for p in (android/mode).glob('*.apk')} for mode in ('mutation','vm','ultra','extended')}
+ apk_sizes={mode:{p.name:dict(bytes=p.stat().st_size,sha256=digest(p)) for p in (android/mode).glob('*.apk')} for mode in (*cp.PROTECTION_MODES,'extended')}
  return dict(schema=1,source_identity=identity,measurement='QEMU full process + dlopen + complete workload; not per-function or hardware latency',runs=rows,apk_sizes=apk_sizes,hardware_measured=False)
 
 def main():

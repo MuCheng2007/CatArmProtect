@@ -22,9 +22,9 @@
       "sha256": "d441ddb0fff04bed81b54179cb039d7db91a30e43b621e678771cd2e285d0f44"
     },
     "CHANGELOG.md": {
-      "bytes": 826,
+      "bytes": 1065,
       "mode": "0644",
-      "sha256": "8d8bab0a0d972f15d1c5c75a5e688dd779bcfafa95d686514824d1e30e2ac610"
+      "sha256": "bbaff3a0d75ec6a41890fc6f44b861a2a6b0628c6b1895ea33360f772d8f251e"
     },
     "CMakeLists.txt": {
       "bytes": 898,
@@ -47,14 +47,14 @@
       "sha256": "4575852d369b1fc06d4a2f59cdc790ec8f560d736ef2e05387af94bb26b04c5d"
     },
     "README.md": {
-      "bytes": 6617,
+      "bytes": 6806,
       "mode": "0644",
-      "sha256": "6fc316074e7c60be2365ac8f2424262f59d1e7d5a910c9a92bb7f299b0c3f61f"
+      "sha256": "1dbadeeed24f4e55cdf1328a305e6d9afa621ec2c3864038836a07b52f121e4f"
     },
     "SBOM.spdx.json": {
       "bytes": 226088,
       "mode": "0644",
-      "sha256": "1fa59ea6e36aa35fdcd300e15c14fd9124be51ba7941d6b60bf24b97d071cb15"
+      "sha256": "3ce11cdc25d8dd70f7b3b4c85aba71cab86173253b0f08b1667cee7890b42cc2"
     },
     "SECURITY.md": {
       "bytes": 883,
@@ -87,9 +87,9 @@
       "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
     },
     "android/README.md": {
-      "bytes": 3137,
+      "bytes": 3167,
       "mode": "0644",
-      "sha256": "98befe946d1edda871d3c599949c256a3cade29f9f21aa49a1d0d77f9baf9fd8"
+      "sha256": "e38a9fed081a29b5cdb2b9564ed03de15e35ae66a1c00a620cf8ac44498164b9"
     },
     "android/VALIDATION.md": {
       "bytes": 2825,
@@ -187,9 +187,9 @@
       "sha256": "5c76b01560ab7ab3b9b5763fd3f9f1a0bc5e4247f07a27bc0a3273617685d841"
     },
     "android/backend/main.cpp": {
-      "bytes": 25369,
+      "bytes": 25397,
       "mode": "0644",
-      "sha256": "8fa2f5b96742dd2636ea3759ef736ff9e0fb8d990e477762580397f2282a6e71"
+      "sha256": "a4af4b2476e8be3cd69322a04aad0b500604e3cff22f9b7727ca3c740b073c33"
     },
     "android/backend/stack_analysis.hpp": {
       "bytes": 15436,
@@ -197,9 +197,9 @@
       "sha256": "0a4ad98cf865c22686e64cc1c6037439d8de9184f00e42b0c419293c55a903b5"
     },
     "android/catprotect_android.py": {
-      "bytes": 39681,
+      "bytes": 39779,
       "mode": "0644",
-      "sha256": "301a47c022ff9c170498192db9e3e3facb9366d7b88a7f25a1af5d404a19777d"
+      "sha256": "6f8917b2dd6fc0f1944d5ccb4e757ce34c2c4750d01341430cf79e3f5e1ab90e"
     },
     "android/elf_metadata.py": {
       "bytes": 16833,
@@ -287,9 +287,9 @@
       "sha256": "f7176b7d66453aa1f91307de9696e21767b552139c025aa12451c49b3854aaa8"
     },
     "android/native_mutation.py": {
-      "bytes": 6021,
+      "bytes": 5852,
       "mode": "0644",
-      "sha256": "16f8d9b8452995fdab622904a34e9431f765c1e8feaf99a73292ea2d8c2d3edb"
+      "sha256": "e58bdda1b785eb4f98209e052288c740a0ef31fd0c946e613f30281386c48c50"
     },
     "android/nonlocal_context.py": {
       "bytes": 3188,
@@ -482,9 +482,9 @@
       "sha256": "d269ef519b3c83c75bd9150e30530ef5b034cdabba58acea31d15b3e4094f7f9"
     },
     "android/tests/a13_modes_integration.py": {
-      "bytes": 3948,
+      "bytes": 4649,
       "mode": "0644",
-      "sha256": "90d3e22d9477a9980834af695a6f9add7505fab29e1f4ff4fd0d0cfb7a14e375"
+      "sha256": "ad22a70d19358408a636c9e8fade67ffa535c8826a19ec1fe579d507732f193c"
     },
     "android/tests/a13_mutation_integration.py": {
       "bytes": 1713,
@@ -497,9 +497,9 @@
       "sha256": "9c81b53a8d6369f421a77564de77422365c0c291f94d6cd50183b031f1555c6c"
     },
     "android/tests/a14_fp_abi_integration.py": {
-      "bytes": 6923,
+      "bytes": 6907,
       "mode": "0644",
-      "sha256": "10f0ef29bb0c7ea2ccd5595c0f70932688652490741b59511a81636236ab3aba"
+      "sha256": "88b0f100577d57562cf2f493ca8732e69071548f7ea6a55798e897f3fcc30514"
     },
     "android/tests/a14_fp_builder.cpp": {
       "bytes": 1981,
@@ -547,9 +547,9 @@
       "sha256": "63758da7077eaf6df16a2b80e619b231648a693b0204fbd7674bace8b1ca5390"
     },
     "android/tests/a15_hardened_integration.py": {
-      "bytes": 6068,
+      "bytes": 5976,
       "mode": "0644",
-      "sha256": "2cba500db4d730897bc4305c75b6143d4d916955de26146402fa33fb65455507"
+      "sha256": "7bd540cf42d029a836dd02f6136b0b939febaf92ca673c36e9ec8fd63f958294"
     },
     "android/tests/a15_matrix_builder.cpp": {
       "bytes": 1083,
@@ -587,9 +587,9 @@
       "sha256": "9dd8fd60c8109b53e14a09ca1eb7917e08af50f45779e52e68eac08bf727f528"
     },
     "android/tests/build_call_apk.py": {
-      "bytes": 36372,
+      "bytes": 36376,
       "mode": "0644",
-      "sha256": "540c5db4c8f8d0c76e93ae6b109cdd2fabd22e8bcbeec4d465655b52fdc3e122"
+      "sha256": "9767f9a5f39084c00a4d5281afe03a85020db3d7cbe5ab45f3fa21662555e8aa"
     },
     "android/tests/build_context_apk.py": {
       "bytes": 3709,
@@ -742,9 +742,9 @@
       "sha256": "c876d7700dbe45afc57c1336ed7785d34f4c5135645212dfa0c6e678ae50d0c2"
     },
     "android/tests/test_a13_modes.py": {
-      "bytes": 2773,
+      "bytes": 4221,
       "mode": "0644",
-      "sha256": "6305c73d2142ad08efa51ea76929c58117d9ff34b26235fb8196afd34662f95b"
+      "sha256": "e9c2d76d92c82ba44d63393813b20231fc673776af60419259c357f840ee5029"
     },
     "android/tests/test_a14_fp_abi.py": {
       "bytes": 1294,
@@ -942,19 +942,19 @@
       "sha256": "6129a2cd0ff30f3ad24e0d68b3d5247a7d724cd809a4f98b43587e42f89840f7"
     },
     "android/tools/a13_acceptance.py": {
-      "bytes": 7962,
+      "bytes": 7931,
       "mode": "0644",
-      "sha256": "53829416074d1f0e2345433116eff118be22621582f9f5307cc7ec60c9c80b81"
+      "sha256": "792b5df5235e7752c144a20c857e43e5cf746b5f3b1bde842887f0a18bfaae35"
     },
     "android/tools/a13_regression.py": {
-      "bytes": 2293,
+      "bytes": 2291,
       "mode": "0644",
-      "sha256": "976f556f8bc3931acf97ec949053d554da0dab8b6ca9ab0f294dfcc7c835f48a"
+      "sha256": "5f50fb9083e16a244b24a4f4e3efca55dd0f0c7a0867743a45f388237136c535"
     },
     "android/tools/a17_android_matrix.py": {
-      "bytes": 3087,
+      "bytes": 3077,
       "mode": "0644",
-      "sha256": "74337d85223ee9eb7959e62009a0db44a6e67a8e4d7b3e8a97995158c0064396"
+      "sha256": "39789b6c94565db77cd29540c36300b1e10c3a6b83ad24607449a8eb561a33e1"
     },
     "android/tools/a17_bundle_negatives.py": {
       "bytes": 2239,
@@ -1022,14 +1022,14 @@
       "sha256": "33bb6a984b1388dc35802974a4798de1bec69f60f03dacbfdde803ad6ff28597"
     },
     "android/tools/product.py": {
-      "bytes": 5827,
+      "bytes": 5815,
       "mode": "0644",
-      "sha256": "28d488e128432f2250e32b3822042435ab4f613c4b85c54ccd0dd4ec7e36c367"
+      "sha256": "102aec8b74b087a6435197547cc9cf5c9a8fc225ede52e6bf25a7d238ec4ff3f"
     },
     "android/tools/protect_call_lab.py": {
-      "bytes": 18478,
+      "bytes": 18555,
       "mode": "0644",
-      "sha256": "7e395a6e8e0737db10f15b0f90338d188be3f8cc24832c82eda193bab574c5e6"
+      "sha256": "4c03c92ee3b99d2d47793a79e9fbfe2b64099d3ade0a45e639a6db4378e19039"
     },
     "android/tools/public_regression.py": {
       "bytes": 5669,
@@ -1047,9 +1047,9 @@
       "sha256": "13382fb1b50c6e9cfd605bca45ac863ca23273a3146a3b463fdf2702826a383d"
     },
     "android/tools/release_bundle.py": {
-      "bytes": 15507,
+      "bytes": 15491,
       "mode": "0644",
-      "sha256": "f6e4077749b9ffb342d55c450185e547a2ae9110739ce7fcb377899b6253fe44"
+      "sha256": "326bcffbbd6b1aca14d2985a74936584e9d3f66751fa2736706ecd41f9eb77f8"
     },
     "android/tools/remaining_regression.py": {
       "bytes": 2750,
@@ -1527,9 +1527,9 @@
       "sha256": "b18179f6ea34491e083dea7d921e9e7e60ed38b209ec9ef9a8cb3550dca777f0"
     },
     "docs/ARCHITECTURE.md": {
-      "bytes": 2044,
+      "bytes": 2467,
       "mode": "0644",
-      "sha256": "b56f8942b8a5c16aae8aca60634d54a623d45a54855d05c40943351a98542d90"
+      "sha256": "5abfae4b268857f6b7bf43cedf1221d6049f9e3ecb4b2fd97916291713a61947"
     },
     "docs/BUILD.md": {
       "bytes": 2493,
@@ -1547,9 +1547,9 @@
       "sha256": "cafc9a28e6ce02250365be7eb869d8776bc73c489c26587471fbd8dc4cdc3d02"
     },
     "docs/USAGE.md": {
-      "bytes": 2156,
+      "bytes": 2399,
       "mode": "0644",
-      "sha256": "78f83a23ee2053d32067918f026d3c8b35f32ed351d0edad4fb02a6cdc339167"
+      "sha256": "86758cdbbdaacdd2cab1640089a010dba78de4ca43de659ff9d2d00295930173"
     },
     "docs/VALIDATION.md": {
       "bytes": 2309,

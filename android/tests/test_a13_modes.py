@@ -6,11 +6,11 @@ from android import catprotect_android as cp
 class MutationAdmission(unittest.TestCase):
     source=struct.pack('<III',0xaa0103e0,0x91001c00,0xd65f03c0)
     def case(self,mode='mutation'):
-        fixed=mode=='ultra';code,rows,count,relocs=mutation.reference(self.source,0x1000,0x1000 if fixed else 0x2000,7,fixed)
+        fixed=mode=='vm';code,rows,count,relocs=mutation.reference(self.source,0x1000,0x1000 if fixed else 0x2000,7,fixed)
         metadata=dict(protection_mode=mode,executed_passes=['arm64-native-mutation']+(['arm64-vm'] if fixed else []),mutation_live_policy='all-gpr-and-nzcv-live',mutation_rows=rows,mutation_rewrites=count,mutation_relocations=relocs,mutation_output_bytes=len(code),mutation_output_fnv64=mutation.fnv(code),mutation_fixed_pc=fixed,native_abi_preserved=True,thread_stack_guard=False,bytecode_revision=0)
         return code,metadata
-    def test_native_and_ultra_contracts(self):
-        for mode in ('mutation','ultra'):
+    def test_native_and_vm_contracts(self):
+        for mode in ('mutation','vm'):
             code,metadata=self.case(mode);mutation.validate(metadata,code,self.source,0x1000,0x2000,7)
     def test_changed_native_payload_is_refused(self):
         code,m=self.case();bad=bytearray(code);bad[0]^=1
@@ -32,3 +32,20 @@ class MutationAdmission(unittest.TestCase):
         with self.assertRaises(ValueError):mutation.reference(struct.pack('<I',0x14000000),0,1<<40,7)
     def test_unknown_mode_is_refused_before_elf_publication(self):
         with self.assertRaises(cp.Rejected):cp.protect_bytes(b'',[],None,None,mode='fake')
+
+    def test_vm_cannot_omit_or_disable_pre_mutation(self):
+        code,metadata=self.case('vm')
+        for key,value in [('executed_passes',['arm64-vm']),('mutation_fixed_pc',False),('mutation_rows',[]),('mutation_output_bytes',0)]:
+            with self.subTest(key=key),self.assertRaises(ValueError):mutation.validate(dict(metadata,**{key:value}),code,self.source,0x1000,0x2000,7)
+        missing=dict(metadata);del missing['protection_mode']
+        with self.assertRaises(ValueError):mutation.validate(missing,code,self.source,0x1000,0x2000,7)
+    def test_vm_pre_pass_without_eligible_recipes_is_recorded(self):
+        original=struct.pack('<I',0xd65f03c0)
+        code,rows,count,relocs=mutation.reference(original,0x1000,0x1000,7,True)
+        _,metadata=self.case('vm');metadata.update(mutation_rows=rows,mutation_rewrites=count,mutation_relocations=relocs,mutation_output_bytes=len(code),mutation_output_fnv64=mutation.fnv(code))
+        mutation.validate(metadata,b'VM payload is distinct from input',original,0x1000,0x2000,7)
+        self.assertEqual(count,0);self.assertEqual(code,original)
+    def test_removed_mode_is_rejected_at_both_python_entry_points(self):
+        for mode in ('ultra','fake'):
+            with self.subTest(mode=mode),self.assertRaises(cp.Rejected):cp.protect_bytes(b'',[],None,None,mode=mode)
+            with self.subTest(mode=mode),self.assertRaises(cp.Rejected):cp.emit_payload(None,None,0,4,0,1,None,mode=mode)

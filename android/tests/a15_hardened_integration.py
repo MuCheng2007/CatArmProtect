@@ -39,11 +39,11 @@ def main():
  run('aarch64-linux-gnu-gcc','-O2','-fPIC','-mbranch-protection=standard','-c',ROOT/'android/runtime/stack_guard.c','-o',out/'guard.o')
  run('aarch64-linux-gnu-gcc','-shared','-nostartfiles','-mbranch-protection=standard','-Wl,-z,max-page-size=16384,-z,force-bti',out/'sample.S',out/'guard.o','-pthread','-o',out/'original.so')
  run('aarch64-linux-gnu-g++','-std=c++20','-O2',out/'loader.cpp','-ldl','-pthread','-o',out/'loader');runs=[]
- for mode,a12,seed in itertools.product(('vm','ultra'),(False,True),(1,2,3)):
-  prefix='' if mode=='vm' else 'ultra-';work=out/f'{prefix}work-{int(a12)}-{seed}';work.mkdir(exist_ok=True);saved=lab.cp.secrets.randbelow;lab.cp.secrets.randbelow=lambda _:seed-1
-  try:data,report=lab.protect((out/'original.so').read_bytes(),config,lab.cp.BACKEND,work,a12=a12,mode=mode)
+ for a12,seed in itertools.product((False,True),(1,2,3)):
+  work=out/f'work-{int(a12)}-{seed}';work.mkdir(exist_ok=True);saved=lab.cp.secrets.randbelow;lab.cp.secrets.randbelow=lambda _:seed-1
+  try:data,report=lab.protect((out/'original.so').read_bytes(),config,lab.cp.BACKEND,work,a12=a12)
   finally:lab.cp.secrets.randbelow=saved
-  file=out/f'{prefix}protected-{int(a12)}-{seed}.so';file.write_bytes(data);(out/f'{prefix}protected-{int(a12)}-{seed}.json').write_text(json.dumps(report,indent=2)+'\n')
+  file=out/f'protected-{int(a12)}-{seed}.so';file.write_bytes(data);(out/f'protected-{int(a12)}-{seed}.json').write_text(json.dumps(report,indent=2)+'\n')
   result=run('qemu-aarch64','-cpu','max','-L','/usr/aarch64-linux-gnu',out/'loader',file);print(result,flush=True);runs.append(result)
  faults=[]
  for kind in ('entry','gate'):

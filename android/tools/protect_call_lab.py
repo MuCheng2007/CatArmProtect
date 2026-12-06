@@ -18,6 +18,7 @@ spec.loader.exec_module(cp)
 
 
 def protect(data,config,backend,workspace,*,stack_provider=None,platform=None,auto_pthread=False,auto_tls=False,auto_cpp_tls=False,a12=False,mode="vm"):
+    if mode not in cp.PROTECTION_MODES:raise ValueError("unknown protection mode")
     if not isinstance(config,dict) or not {'schema','functions'}<=set(config) or set(config)-{'schema','functions','thread_entries','jni_tables','register_natives_sites','fp','atomic','hardened','unwind','guest_eh','nonlocal'} or config['schema']!=1:
         raise ValueError('lab selection requires schema=1 and functions')
     atomic=config.get('atomic',False);hardened=config.get('hardened',False)
@@ -234,7 +235,7 @@ def main():
     p.add_argument('--auto-tls',action='store_true')
     p.add_argument('--auto-cpp-tls',action='store_true')
     p.add_argument("--a12",action="store_true")
-    p.add_argument("--mode",choices=["mutation","vm","ultra"],default="vm")
+    p.add_argument("--mode",choices=cp.PROTECTION_MODES,default="vm")
     a=p.parse_args()
     if a.input.resolve()==a.output.resolve():p.error('input must not be overwritten')
     if a.stack_provider and not a.platform:p.error('--stack-provider requires --platform')

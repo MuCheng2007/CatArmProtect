@@ -58,10 +58,10 @@ def main():
  loader=(out/'helper.cpp').read_text();loader=loader.replace('unsigned checks=0;','auto reg=reinterpret_cast<int(*)(std::uint64_t,unsigned,std::uint64_t)>(dlsym(h,"catprotect_stack_register"));if(!reg||reg(4*1024*1024,16,16384))return 6;unsigned checks=0;')
  (out/'loader.cpp').write_text(loader);run('aarch64-linux-gnu-g++','-std=c++20','-O2','-DLOADER',out/'loader.cpp','-ldl','-o',out/'loader')
  baseline=run('qemu-aarch64','-L','/usr/aarch64-linux-gnu',out/'loader',out/'original.so');results=[]
- for index,(mode,a12,layout) in enumerate(itertools.product(('vm','mutation','ultra'),(False,True),range(3))):
+ for index,(mode,a12,layout) in enumerate(itertools.product(('vm','mutation'),(False,True),range(3))):
   work=out/f'work-{index}';work.mkdir(exist_ok=True);data,report=lab.protect((out/'original.so').read_bytes(),config,lab.cp.BACKEND,work,a12=a12,mode=mode)
   path=out/f'protected-{index}.so';path.write_bytes(data);execution=run('qemu-aarch64','-L','/usr/aarch64-linux-gnu',out/'loader',path);assert execution==baseline
   (out/f'protected-{index}.json').write_text(json.dumps(report,indent=2)+'\n');results.append(execution);print(index,execution,flush=True)
  assert source_identity()==identity
- (out/'results.json').write_text(json.dumps(dict(schema=1,pass_=True,source_identity=identity,runs=results,native_checks=23040,modes=['vm','mutation','ultra'],a12_combinations=True,cases=[c[0] for c in CASES],abi=FP_ABI,release_eligible=False),indent=2)+'\n');print('A14_FP_ABI_INTEGRATION_PASS checks=23040')
+ (out/'results.json').write_text(json.dumps(dict(schema=1,pass_=True,source_identity=identity,runs=results,native_checks=15360,modes=['vm','mutation'],a12_combinations=True,cases=[c[0] for c in CASES],abi=FP_ABI,release_eligible=False),indent=2)+'\n');print('A14_FP_ABI_INTEGRATION_PASS checks=15360')
 if __name__=='__main__':main()

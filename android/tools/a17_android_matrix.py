@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build, execute, replay and seal current project APKs in all three modes."""
+"""Build, execute, replay and seal current project APKs in both protection modes."""
 import argparse,json,shutil,subprocess,sys
 from pathlib import Path
 from a07_evidence import ROOT,source_identity,require,write,digest,manifest
@@ -19,7 +19,7 @@ def main():
  p=argparse.ArgumentParser(description=__doc__);p.add_argument('--output',type=Path,required=True);p.add_argument('--serial',required=True);p.add_argument('--sdk',type=Path,default=sdk_default(),required=sdk_default() is None);p.add_argument('--java-home',type=Path,default=java_home_default(),required=java_home_default() is None);a=p.parse_args();out=a.output.resolve();require(not out.exists(),'Android matrix output must be new');out.mkdir(parents=True);identity=source_identity();sealed=out/'sealed';sealed.mkdir()
  subprocess.run([str(a.sdk/'platform-tools/adb.exe'),'-s',a.serial,'shell','setprop','debug.checkjni','1'],check=True)
  common=['--serial',a.serial,'--sdk',a.sdk,'--java-home',a.java_home]
- for mode in ('mutation','vm','ultra'):
+ for mode in ('mutation','vm'):
   raw=out/('raw-'+mode)
   command=[sys.executable,ROOT/'android/tests/build_call_apk.py','--output',raw,*common,'--binary-guard','--dynamic-jni','--runtime-jni','--auto-pthread','--auto-tls','--auto-cpp-tls','--protected-jni','--protected-canary','--indexed-canary','--protected-utf','--protected-bytes','--mode',mode]
   if mode!='mutation':command+=['--a12']
@@ -31,5 +31,5 @@ def main():
  for i in range(3):files += [f'protected-{i}.so',f'protected-{i}.json',f'protected-{i}.apk',f'protected-{i}.apk.protection.json']
  for name in files:shutil.copyfile(raw/name,destination/name)
  binding(destination,identity);print('A17_ANDROID_EXTENDED_PASS',flush=True)
- write(out/'results.json',dict(schema=1,pass_=True,source_identity=identity,software_only=True,physical_device_verified=False,project_apk_runs=32,sealed_manifest=manifest(sealed,['mutation','vm','ultra','extended'])))
+ write(out/'results.json',dict(schema=1,pass_=True,source_identity=identity,software_only=True,physical_device_verified=False,project_apk_runs=24,sealed_manifest=manifest(sealed,['mutation','vm','extended'])))
 if __name__=='__main__':main()

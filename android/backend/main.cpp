@@ -52,7 +52,7 @@ std::string entry_fields(const catprotect::a64::EntryPlan& entry,std::uint64_t s
 
 std::string mutation_fields(const std::string& mode,const catprotect::a64::NativeMutation& m){
     std::uint64_t hash=UINT64_C(14695981039346656037);for(auto b:m.code){hash^=b;hash*=UINT64_C(1099511628211);}
-    std::ostringstream out;out<<",\"protection_mode\":"<<json_string(mode)<<",\"executed_passes\":"<<(mode=="mutation"?"[\"arm64-native-mutation\"]":mode=="ultra"?"[\"arm64-native-mutation\",\"arm64-vm\"]":"[\"arm64-vm\"]")
+    std::ostringstream out;out<<",\"protection_mode\":"<<json_string(mode)<<",\"executed_passes\":"<<(mode=="mutation"?"[\"arm64-native-mutation\"]":"[\"arm64-native-mutation\",\"arm64-vm\"]")
         <<",\"mutation_rewrites\":"<<m.rewritten<<",\"mutation_relocations\":"<<m.relocated<<",\"mutation_fixed_pc\":"<<(m.fixed?"true":"false")
         <<",\"mutation_output_bytes\":"<<m.code.size()<<",\"mutation_output_fnv64\":"<<json_string(std::to_string(hash))<<",\"mutation_live_policy\":\"all-gpr-and-nzcv-live\",\"mutation_rows\":[";
     bool first=true;for(auto r:m.rows){if(!first)out<<',';first=false;out<<"{\"source\":"<<r.source<<",\"output\":"<<r.output<<",\"kind\":"<<json_string(r.kind)<<",\"words\":"<<r.words<<'}';}
@@ -195,7 +195,6 @@ int main(int argc, char** argv) {
         if (!seed) throw std::runtime_error("seed must be nonzero");
         auto profile = std::string(argv[7]);std::string mode="vm";
         if(profile.ends_with("+mutation")){mode="mutation";profile.resize(profile.size()-9);}
-        else if(profile.ends_with("+ultra")){mode="ultra";profile.resize(profile.size()-6);}
         const bool hardened=profile.ends_with("+hardened");if(hardened)profile.resize(profile.size()-9);
         const bool atomic=profile.ends_with("+atomic");if(atomic)profile.resize(profile.size()-7);
         const bool a12=profile.ends_with("+a12");
@@ -263,7 +262,9 @@ int main(int argc, char** argv) {
             };
         }
         catprotect::a64::NativeMutation mutation;
-        if(mode=="ultra"){
+        // VM always receives the PC/length-preserving native mutation pass.
+        // Native call sites and guest exception/nonlocal PC maps stay valid.
+        if(mode=="vm"){
             auto original=image.read_va(symbol.value,symbol.size);if(!original)throw std::invalid_argument("mutation input unavailable");
             mutation=catprotect::a64::mutate_native(*original,symbol.value,symbol.value,seed,true);
             image=image.with_code_bytes(symbol.value,mutation.code);

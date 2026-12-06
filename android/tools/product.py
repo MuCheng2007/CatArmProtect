@@ -7,7 +7,7 @@ from android import catprotect_android as cp
 import protect_call_lab as lab
 
 PROFILES={
- 'integer-leaf-v1':dict(experimental=False,software_scope='selected integer leaf functions; mutation/vm/ultra'),
+ 'integer-leaf-v1':dict(experimental=False,software_scope='selected integer leaf functions; mutation/vm'),
  'integer-call-lab-v1':dict(experimental=True,software_scope='explicit machine-word ABI and declared native/JNI calls'),
  'arm64-extended-lab-v1':dict(experimental=True,software_scope='explicit FP/HFA/HVA, fixed128 SIMD, atomics, PAC/BTI, guest C++ catch/cleanup and linked-SDK signal/nonlocal contexts'),
 }
@@ -34,7 +34,7 @@ def main(argv=None):
  verify=s.add_parser('verify');verify.add_argument('bundle',type=Path)
  reproduce=s.add_parser('reproduce');reproduce.add_argument('bundle',type=Path);reproduce.add_argument('--output',type=Path,required=True)
  for command in ('so','apk'):
-  q=s.add_parser(command);q.add_argument('input',type=Path);q.add_argument('output',type=Path);q.add_argument('--selection',type=Path,required=True);q.add_argument('--experimental',action='store_true');q.add_argument('--a12',action='store_true');q.add_argument('--mode',choices=['mutation','vm','ultra'],default='vm');q.add_argument('--stack-provider',type=Path);q.add_argument('--platform',choices=['android','linux']);q.add_argument('--auto-pthread',action='store_true');q.add_argument('--auto-tls',action='store_true');q.add_argument('--auto-cpp-tls',action='store_true')
+  q=s.add_parser(command);q.add_argument('input',type=Path);q.add_argument('output',type=Path);q.add_argument('--selection',type=Path,required=True);q.add_argument('--experimental',action='store_true');q.add_argument('--a12',action='store_true');q.add_argument('--mode',choices=cp.PROTECTION_MODES,default='vm');q.add_argument('--stack-provider',type=Path);q.add_argument('--platform',choices=['android','linux']);q.add_argument('--auto-pthread',action='store_true');q.add_argument('--auto-tls',action='store_true');q.add_argument('--auto-cpp-tls',action='store_true')
   if command=='apk':
    q.add_argument('--build-tools',type=Path,required=True);q.add_argument('--java',type=Path,required=True);q.add_argument('--keystore',type=Path,required=True);q.add_argument('--alias',required=True);q.add_argument('--password-env',required=True)
  a=p.parse_args(argv)

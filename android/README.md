@@ -6,7 +6,7 @@
 
 Binary-level protection for selected complete functions in `arm64-v8a` ELF shared libraries, with APK repackaging, signing and 16 KiB ZIP alignment. The input library does not need source-level virtualization markers. Java/Kotlin DEX protection is outside the current component.
 
-The backend supports native Mutation, VM virtualization and Ultra (native rewriting followed by virtualization). VM features include per-function handlers, relative dispatch variants, register-role permutations, reversible bytecode field/state encoding, CFG boundary checks and optional A12 sibling state/fusion. Field encoding is not authenticated encryption.
+The backend supports native Mutation and VM. VM always performs a PC/length-preserving native mutation pass before lifting and virtualization. VM features include per-function handlers, relative dispatch variants, register-role permutations, reversible bytecode field/state encoding, CFG boundary checks and optional A12 sibling state/fusion. Field encoding is not authenticated encryption.
 
 The default `integer-leaf-v1` profile handles the supported integer/pointer leaf subset. Explicit experimental configurations add native/JNI ABI calls, thread budgets, FP/HFA/HVA and fixed NEON, atomics, PAC/BTI handling, unwind, guest catch/cleanup and signal/nonlocal contexts. Unknown instructions, incomplete functions and unsupported ABI shapes are rejected. Extended features require declarations and, where documented, the matching SDK.
 

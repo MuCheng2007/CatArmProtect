@@ -8,10 +8,9 @@ flowchart LR
   Lift --> Stack[Bounded stack / ABI checks]
   Stack --> Mode{Protection mode}
   Mode --> Mutation[Native mutation]
-  Mode --> VM[Profiles, field codec and VM emission]
-  Mode --> Ultra[Mutation followed by VM]
+  Mode --> Pre[Fixed PC and length native mutation]
+  Pre --> VM[Profiles, field codec and VM emission]
   VM --> Write[ELF metadata-preserving writer]
-  Ultra --> Write
   Mutation --> Write
   Write --> APK[Optional APK repack, align and sign]
 ```
@@ -25,3 +24,5 @@ The basic ELF writer preserves existing segment VAs and dynamic metadata, append
 Call/FP/JNI forms use explicit contracts. The native guard checks stack bounds and budget before frame allocation. The context SDK delegates C++ language matching to the input library's personality and manages VM frames/windows, signal scopes and nonlocal restoration. See [the SDK guide](../android/CONTEXTS.md).
 
 Other architectures retained in the upstream C++ subset are not advertised Android CLI targets. Runtime/ELF/parser changes require native QEMU comparisons and, for formal device claims, real ARM64 acceptance.
+
+VM always performs the fixed-PC native mutation pass before lifting, including call, FP/atomic, unwind and nonlocal profiles. The selected function size, call-site addresses and EH/nonlocal PC maps remain unchanged. The Python writer independently reconstructs the mutation recipes and rejects missing or inconsistent pre-pass evidence. Functions without eligible recipes still carry a full fixed-PC pass record and zero rewrites.
