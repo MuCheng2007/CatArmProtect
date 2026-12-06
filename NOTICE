@@ -1,0 +1,14 @@
+CatArmProtect (CAP) source preview
+
+This distribution contains a modified subset of myVMP.
+Original copyright and license notices are retained in
+android/vendor/myvmp/NOTICE and android/vendor/myvmp/LICENSE.
+
+The Android integration and local modifications are distributed under
+GPL-3.0-only. The pinned upstream revision, changed files and modification
+date are recorded in android/vendor/myvmp/UPSTREAM.json and PATCHES.json.
+No additional linking or runtime exception is included.
+
+The test-only AOSP JNI header retains its separate Apache-2.0 license and
+Copyright (C) 2006 The Android Open Source Project notice. See
+android/tests/vendor/android-jni/ for the original header and complete license.

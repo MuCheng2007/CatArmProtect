@@ -1,0 +1,8 @@
+// Generated dispatch-bank geometry.
+.equ CP_LAYOUT_BANKS, 4
+.equ CP_LAYOUT_ROLE_SHIFT, 1
+.equ CP_LAYOUT_ROLE_MASK, 3
+.equ CP_LAYOUT_STRIDE_MASK, 127
+.equ CP_LAYOUT_STRIDE_SHIFT, 1
+.equ CP_LAYOUT_STRIDE_OR, 1
+.equ CP_LAYOUT_BANK_SHIFT, 10

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "libraries": {
+    "lib/arm64-v8a/libcatprotectdemo.so": [
+      {"symbol": "cp_mix", "profile": "integer-leaf-v1"},
+      {"symbol": "cp_flags", "profile": "integer-leaf-v1"},
+      {"symbol": "cp_memory", "profile": "integer-leaf-v1"},
+      {"symbol": "cp_pair", "profile": "integer-leaf-v1"},
+      {"symbol": "cp_width", "profile": "integer-leaf-v1"},
+      {"symbol": "cp_c_checksum", "profile": "integer-leaf-v1"},
+      {"symbol": "cp_c_license", "profile": "integer-leaf-v1"}
+    ]
+  }
+}

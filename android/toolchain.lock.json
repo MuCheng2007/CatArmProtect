@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "ndk": {
+    "release": "r30",
+    "revision": "30.0.16248370",
+    "host": "windows-x86_64",
+    "archive_root": "android-ndk-r30",
+    "url": "https://dl.google.com/android/repository/android-ndk-r30-windows.zip",
+    "size": 727980788,
+    "sha1": "9bf167a1985fa7d4a036186b78f702eab9179408",
+    "source": "https://developer.android.com/ndk/downloads"
+  },
+  "target": "aarch64-linux-android",
+  "api": 23,
+  "platform": "android-35",
+  "build_tools": "36.1.0",
+  "java_major": 21,
+  "page_alignment": 16384
+}

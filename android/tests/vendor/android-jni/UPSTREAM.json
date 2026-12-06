@@ -1,0 +1,11 @@
+{
+  "url": "https://android.googlesource.com/platform/libnativehelper/",
+  "commit": "aef2939781fc0b57b4477df7160935cdf5697919",
+  "path": "include_jni/jni.h",
+  "sha256": "2a3cea5e4306872202592406593f6465f07b848d75ed03ad07e2936479867f0a",
+  "license": "Apache-2.0",
+  "modified": false,
+  "ndk_r30_header_identical": false,
+  "notice_path": "NOTICE",
+  "notice_sha256": "38751245389e1e23f73e6f5384b5cbe7fa972cc4410c5adc9c04b082a0b9561a"
+}

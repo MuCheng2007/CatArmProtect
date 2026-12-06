@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "version": 1,
+  "widths": [
+    8,
+    16,
+    32,
+    64
+  ],
+  "steps": [
+    "xor_key",
+    "add_rotated_key",
+    "rotate_key"
+  ],
+  "bias_rotation": 17,
+  "state_rotation": 7,
+  "state_constant": "0xd1b54a32d192ed03",
+  "pc_mix": "0x9e3779b9",
+  "opcode_mix": "0x85ebca6b",
+  "master_mix": "0x9e3779b9",
+  "block_initial": "0x6a09e667",
+  "block_mix": "0x85ebca6b",
+  "profile_mix": "0x27d4eb2d",
+  "block_shift_a": 13,
+  "block_shift_b": 17,
+  "block_shift_c": 5,
+  "owner_mix": "0x9e37",
+  "block_whitening": "0x3d",
+  "profile_whitening": "0x6d",
+  "translation_profile_mix": "0x5d",
+  "translation_index_mix": "0x9b"
+}

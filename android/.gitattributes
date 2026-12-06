@@ -1,0 +1,7 @@
+*.sh text eol=lf
+*.S text eol=lf
+*.cpp text eol=lf
+*.hpp text eol=lf
+*.inc text eol=lf
+*.py text eol=lf
+*.md text eol=lf

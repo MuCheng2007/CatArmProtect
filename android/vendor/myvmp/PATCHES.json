@@ -1,0 +1,525 @@
+{
+  "commit": "03b625498db4ff72f48eade29d3d8f874b3aa2d3",
+  "files": [
+    {
+      "local_sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+      "path": "LICENSE",
+      "status": "unchanged",
+      "upstream_sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+    },
+    {
+      "local_sha256": "9a668923d5c39aef2a84445502493e98605a7d395ec9b156ecb4dd1fbb03f72d",
+      "path": "NOTICE",
+      "status": "unchanged",
+      "upstream_sha256": "9a668923d5c39aef2a84445502493e98605a7d395ec9b156ecb4dd1fbb03f72d"
+    },
+    {
+      "local_sha256": "e9dd8507f4bf0c6f42458e41aea833ad0bd3f6127272335eee9bf4d58541ed67",
+      "path": "VERSION",
+      "status": "unchanged",
+      "upstream_sha256": "e9dd8507f4bf0c6f42458e41aea833ad0bd3f6127272335eee9bf4d58541ed67"
+    },
+    {
+      "local_sha256": "50dbf606f3915d89bc40107983fdcc4b66a55671f8d6e74196d5ef270f1af377",
+      "path": "docs/research.md",
+      "status": "modified",
+      "upstream_sha256": "548f3f420117b5a33271b5adb19b0c539748a74d70aaf1fcbb8498092d67b7b9"
+    },
+    {
+      "local_sha256": "189d385d69757028ca51d0914a0c5abee9d86902064b14da17b82fa0912c09b8",
+      "path": "docs/zh-CN/research.md",
+      "status": "modified",
+      "upstream_sha256": "7188aafb34b8c4a83f2fce595b7ba3a50d70e6be8e9219c3f46e97f4a16e5255"
+    },
+    {
+      "local_sha256": "6b3574d622016c63081885f16198978cfaba1c33b1d8e3d194048309199d085c",
+      "path": "include/myvmp/arm32/decoder.hpp",
+      "status": "unchanged",
+      "upstream_sha256": "6b3574d622016c63081885f16198978cfaba1c33b1d8e3d194048309199d085c"
+    },
+    {
+      "local_sha256": "de40ee2400eafc93d49512fd165289689151703766b21308965d1db5c82fcd15",
+      "path": "include/myvmp/arm64/decoder.hpp",
+      "status": "modified",
+      "upstream_sha256": "ddf7a32efe7979ab427876dcfd24ca881ec92a4907f09920f40662421483a008"
+    },
+    {
+      "local_sha256": "ccaa7c10316810dc73608f46f636dcf5157eb4d7b1ccafdf8416766d93dde801",
+      "path": "include/myvmp/bytecode/bytecode.hpp",
+      "status": "modified",
+      "upstream_sha256": "3222f09cccf2a87b3a7db493f727fbc5cf0c730408e28a5d27614432c44a07c2"
+    },
+    {
+      "local_sha256": "b0b83646b03416d16a55de733e17d3326d18c75c5bbefb9fd21b1423eb455504",
+      "path": "include/myvmp/elf/elf.hpp",
+      "status": "modified",
+      "upstream_sha256": "4b6628415f9539653ba7e53a17d26a6a7eb68497546dc0212a5fcbdca004b5a0"
+    },
+    {
+      "local_sha256": "402405299124cf2eebd29dc85f6a6cda279f6a61732144af997113b40ff1af69",
+      "path": "include/myvmp/elf/patch_plan.hpp",
+      "status": "unchanged",
+      "upstream_sha256": "402405299124cf2eebd29dc85f6a6cda279f6a61732144af997113b40ff1af69"
+    },
+    {
+      "local_sha256": "cf95af11acd2d38e6ede87f89ca40810ef6420290c737cb062b36c23e1539370",
+      "path": "include/myvmp/ir/analysis.hpp",
+      "status": "unchanged",
+      "upstream_sha256": "cf95af11acd2d38e6ede87f89ca40810ef6420290c737cb062b36c23e1539370"
+    },
+    {
+      "local_sha256": "361c6faa4feaeeeb6aa73b27c47c9d9e43c71c1d40cc416eedfcf19309cbfce5",
+      "path": "include/myvmp/ir/ir.hpp",
+      "status": "modified",
+      "upstream_sha256": "0996d4c7553456efd6a7f8ca4608e9553f94d9a67e5f7b19fddb6f8bafe7f243"
+    },
+    {
+      "local_sha256": "5ed393487245d54ef429feda4a4decac4d3d472bfc637293ecf5655ee09a56b7",
+      "path": "include/myvmp/ir/vector.hpp",
+      "status": "unchanged",
+      "upstream_sha256": "5ed393487245d54ef429feda4a4decac4d3d472bfc637293ecf5655ee09a56b7"
+    },
+    {
+      "local_sha256": "b9735dbd4e78836eea1e71d3733937c0c9352d72fb8812a5e40ff41420beca83",
+      "path": "include/myvmp/patch/aarch64_trampoline.hpp",
+      "status": "unchanged",
+      "upstream_sha256": "b9735dbd4e78836eea1e71d3733937c0c9352d72fb8812a5e40ff41420beca83"
+    },
+    {
+      "local_sha256": "6364b39e4f043bee2e88758335db8b4452e718caa4256c74b101ea5b9c38116b",
+      "path": "include/myvmp/patch/arm32_trampoline.hpp",
+      "status": "unchanged",
+      "upstream_sha256": "6364b39e4f043bee2e88758335db8b4452e718caa4256c74b101ea5b9c38116b"
+    },
+    {
+      "local_sha256": "40d60e77c4b9221877cdc47b0e3d298e606e6d945dea1887ab08d0d55a4edffd",
+      "path": "include/myvmp/patch/elf_writer.hpp",
+      "status": "unchanged",
+      "upstream_sha256": "40d60e77c4b9221877cdc47b0e3d298e606e6d945dea1887ab08d0d55a4edffd"
+    },
+    {
+      "local_sha256": "bc2df9573d5a8fa3121a30b7c93c67ddb07d0fced4b8cf08ff8da334d77b1b8a",
+      "path": "include/myvmp/patch/pc_relative.hpp",
+      "status": "unchanged",
+      "upstream_sha256": "bc2df9573d5a8fa3121a30b7c93c67ddb07d0fced4b8cf08ff8da334d77b1b8a"
+    },
+    {
+      "local_sha256": "97eea551b9dbfa546eea84949de8740d96f460f358e1308b4b5945f61776763c",
+      "path": "include/myvmp/patch/riscv64_trampoline.hpp",
+      "status": "unchanged",
+      "upstream_sha256": "97eea551b9dbfa546eea84949de8740d96f460f358e1308b4b5945f61776763c"
+    },
+    {
+      "local_sha256": "572a2fb1a58b53f5bc6fa345f83a2375f524e75017433546e6c7025788c083ef",
+      "path": "include/myvmp/protect/aarch64.hpp",
+      "status": "modified",
+      "upstream_sha256": "891d698a13ff519343c5a7b807bee41c1eb2909c6ac6f2180edb23da0ce80ec3"
+    },
+    {
+      "local_sha256": "32c97e341e2310670aa63463e0111c7e24fd47a4df00172400292b135b9a306a",
+      "path": "include/myvmp/protect/arm32.hpp",
+      "status": "unchanged",
+      "upstream_sha256": "32c97e341e2310670aa63463e0111c7e24fd47a4df00172400292b135b9a306a"
+    },
+    {
+      "local_sha256": "8046fdcdab16091e1591f26a209bd2a34b34045542b20adb50c7f6279e850747",
+      "path": "include/myvmp/protect/common.hpp",
+      "status": "unchanged",
+      "upstream_sha256": "8046fdcdab16091e1591f26a209bd2a34b34045542b20adb50c7f6279e850747"
+    },
+    {
+      "local_sha256": "a5f2281cd5a4ad89bde87ef706e9fef9135b615df0b35fb41ae02f45a3ba5ee0",
+      "path": "include/myvmp/protect/riscv64.hpp",
+      "status": "unchanged",
+      "upstream_sha256": "a5f2281cd5a4ad89bde87ef706e9fef9135b615df0b35fb41ae02f45a3ba5ee0"
+    },
+    {
+      "local_sha256": "b222e1769761cce0a9c7993688737e49e51fdfd3acb002bc2363a5ff4742d0a0",
+      "path": "include/myvmp/protect/sidecar.hpp",
+      "status": "unchanged",
+      "upstream_sha256": "b222e1769761cce0a9c7993688737e49e51fdfd3acb002bc2363a5ff4742d0a0"
+    },
+    {
+      "local_sha256": "9ac54385f768d3193029659fd24f06619b9ce6eb564a8dd9cb6378445bd9aaf2",
+      "path": "include/myvmp/riscv64/decoder.hpp",
+      "status": "unchanged",
+      "upstream_sha256": "9ac54385f768d3193029659fd24f06619b9ce6eb564a8dd9cb6378445bd9aaf2"
+    },
+    {
+      "local_sha256": "c3529d321d3bee2f8e96a2d01ecd97627cdd90ed0df890c1fca43fbdcec01de7",
+      "path": "include/myvmp/runtime/aarch64.hpp",
+      "status": "modified",
+      "upstream_sha256": "0093e5a4faedfa4c5956795e4f0c5710747f67d652a61f86ac8c54e0a9289a60"
+    },
+    {
+      "local_sha256": "dcbea9b9b6dfba95941ad06f5f8b53114c47e4f1c7585cc2d58c3144f07d50c3",
+      "path": "include/myvmp/runtime/aarch64_blob.inc",
+      "status": "modified",
+      "upstream_sha256": "84bbcae8f38dcdf1078509cd14af13739dc00094ebe77743f7ccfddc49c074d6"
+    },
+    {
+      "local_sha256": "8ecd8c3bb09df0a66a7f5ce5de76f2902f9233b43fb953387c53923b3e0bc098",
+      "path": "include/myvmp/runtime/aarch64_layout.inc",
+      "status": "added",
+      "upstream_sha256": null
+    },
+    {
+      "local_sha256": "a167dc188719cbb8f07122ecb37f9e1a8bbbf2ae67402fc07ac46fbf3d6ca761",
+      "path": "include/myvmp/runtime/aarch64_r0_t1_blob.inc",
+      "status": "added",
+      "upstream_sha256": null
+    },
+    {
+      "local_sha256": "0bbd20f4efb7a1126eeb70344e5787e64524b19b84b72993d466f235c4abc376",
+      "path": "include/myvmp/runtime/aarch64_r0_t1_layout.inc",
+      "status": "added",
+      "upstream_sha256": null
+    },
+    {
+      "local_sha256": "dc338d0a19add9cc54d38ce6d69b914df60cb55ea755bd85748c161b639b9d80",
+      "path": "include/myvmp/runtime/aarch64_r1_t0_blob.inc",
+      "status": "added",
+      "upstream_sha256": null
+    },
+    {
+      "local_sha256": "8ecd8c3bb09df0a66a7f5ce5de76f2902f9233b43fb953387c53923b3e0bc098",
+      "path": "include/myvmp/runtime/aarch64_r1_t0_layout.inc",
+      "status": "added",
+      "upstream_sha256": null
+    },
+    {
+      "local_sha256": "c2e202203e80b72197b6159180c43b07592f660fcedbccdfc0627c09f7ba544c",
+      "path": "include/myvmp/runtime/aarch64_r1_t1_blob.inc",
+      "status": "added",
+      "upstream_sha256": null
+    },
+    {
+      "local_sha256": "0bbd20f4efb7a1126eeb70344e5787e64524b19b84b72993d466f235c4abc376",
+      "path": "include/myvmp/runtime/aarch64_r1_t1_layout.inc",
+      "status": "added",
+      "upstream_sha256": null
+    },
+    {
+      "local_sha256": "3abc3e2ff77e1de60932c501bca96bf7f99af69c71f69b041f534c92281f3c53",
+      "path": "include/myvmp/runtime/aarch64_r2_t0_blob.inc",
+      "status": "added",
+      "upstream_sha256": null
+    },
+    {
+      "local_sha256": "8ecd8c3bb09df0a66a7f5ce5de76f2902f9233b43fb953387c53923b3e0bc098",
+      "path": "include/myvmp/runtime/aarch64_r2_t0_layout.inc",
+      "status": "added",
+      "upstream_sha256": null
+    },
+    {
+      "local_sha256": "6ad4579e09fe3c9ab966048805c0e356cfee9fea9007d5c4f66e74b59807ae37",
+      "path": "include/myvmp/runtime/aarch64_r2_t1_blob.inc",
+      "status": "added",
+      "upstream_sha256": null
+    },
+    {
+      "local_sha256": "0bbd20f4efb7a1126eeb70344e5787e64524b19b84b72993d466f235c4abc376",
+      "path": "include/myvmp/runtime/aarch64_r2_t1_layout.inc",
+      "status": "added",
+      "upstream_sha256": null
+    },
+    {
+      "local_sha256": "3f9094718fe55fa7a34af1db023343ea7af2c9a5ea5fc724f92baa372c83bb80",
+      "path": "include/myvmp/runtime/aarch64_r3_t0_blob.inc",
+      "status": "added",
+      "upstream_sha256": null
+    },
+    {
+      "local_sha256": "8ecd8c3bb09df0a66a7f5ce5de76f2902f9233b43fb953387c53923b3e0bc098",
+      "path": "include/myvmp/runtime/aarch64_r3_t0_layout.inc",
+      "status": "added",
+      "upstream_sha256": null
+    },
+    {
+      "local_sha256": "1402718fab6335e00978281732b3b87db81aabe2880fe3d5fd0c379c5debb553",
+      "path": "include/myvmp/runtime/aarch64_r3_t1_blob.inc",
+      "status": "added",
+      "upstream_sha256": null
+    },
+    {
+      "local_sha256": "0bbd20f4efb7a1126eeb70344e5787e64524b19b84b72993d466f235c4abc376",
+      "path": "include/myvmp/runtime/aarch64_r3_t1_layout.inc",
+      "status": "added",
+      "upstream_sha256": null
+    },
+    {
+      "local_sha256": "614f2ba0acf187d84118957057716b87fb87a5eb485d1da0353293b5c17cd610",
+      "path": "include/myvmp/runtime/arm32.hpp",
+      "status": "unchanged",
+      "upstream_sha256": "614f2ba0acf187d84118957057716b87fb87a5eb485d1da0353293b5c17cd610"
+    },
+    {
+      "local_sha256": "bcdcada874d5bef5505af06efcdf0f37fce61af15f4dc94b7a67396f7fafca0f",
+      "path": "include/myvmp/runtime/arm32_blob.inc",
+      "status": "unchanged",
+      "upstream_sha256": "bcdcada874d5bef5505af06efcdf0f37fce61af15f4dc94b7a67396f7fafca0f"
+    },
+    {
+      "local_sha256": "4762dab66748d4e68951c52033ee92ee1425cc6db04385c45aea77fc29c3f6eb",
+      "path": "include/myvmp/runtime/format.hpp",
+      "status": "unchanged",
+      "upstream_sha256": "4762dab66748d4e68951c52033ee92ee1425cc6db04385c45aea77fc29c3f6eb"
+    },
+    {
+      "local_sha256": "40f27d01e935c0cddcdd0b559066fe3333adf2543b21eb77927e0f7be8a8f3f0",
+      "path": "include/myvmp/runtime/profile_tables.hpp",
+      "status": "unchanged",
+      "upstream_sha256": "40f27d01e935c0cddcdd0b559066fe3333adf2543b21eb77927e0f7be8a8f3f0"
+    },
+    {
+      "local_sha256": "8b5b5e0b20b2bf89de219e867061f4763ca97ea5e96a7764344e98d85fe92414",
+      "path": "include/myvmp/runtime/riscv64.hpp",
+      "status": "unchanged",
+      "upstream_sha256": "8b5b5e0b20b2bf89de219e867061f4763ca97ea5e96a7764344e98d85fe92414"
+    },
+    {
+      "local_sha256": "2a4aadd713494956920537eed2f563b9aca289936578ee3f6ce0f05ccd1baee1",
+      "path": "include/myvmp/runtime/riscv64_blob.inc",
+      "status": "unchanged",
+      "upstream_sha256": "2a4aadd713494956920537eed2f563b9aca289936578ee3f6ce0f05ccd1baee1"
+    },
+    {
+      "local_sha256": "ac1b44b6e780bd7e42fe468a4c0c3e6c91503aa07ee42cae828079a4e2031920",
+      "path": "include/myvmp/runtime/state_bridge.hpp",
+      "status": "added",
+      "upstream_sha256": null
+    },
+    {
+      "local_sha256": "bdb5152808892e1710604c74802391860711393d33292e5c5f0ff6f76463e94f",
+      "path": "include/myvmp/vm/multi_vm.hpp",
+      "status": "modified",
+      "upstream_sha256": "a50fef098b90e345d07d51f8139a36a0288df46765b24b8c04fb6980e3e5d82e"
+    },
+    {
+      "local_sha256": "08d95c53decabe3cbedaca994ee19e1f3b04d1702e103d83f99b4fb773b217fe",
+      "path": "include/myvmp/vm/state_encoding.hpp",
+      "status": "modified",
+      "upstream_sha256": "bf0553ba57632408cf9e497088dd4b8787678bea9d0acc1975e8d5684c60662c"
+    },
+    {
+      "local_sha256": "908e60ddc076f8a48d5a1ba26a2264b397a79b256571ec11c0451d769da95a70",
+      "path": "include/myvmp/vm/vm.hpp",
+      "status": "unchanged",
+      "upstream_sha256": "908e60ddc076f8a48d5a1ba26a2264b397a79b256571ec11c0451d769da95a70"
+    },
+    {
+      "local_sha256": "21fb4cb5b233253b44b73e75b65851d8cb98c12bb69a5751458a50ab558e1105",
+      "path": "include/myvmp/vmisa/function_isa.hpp",
+      "status": "modified",
+      "upstream_sha256": "830b5b3391529c7f7ffffd44623a07e741221d2d1f730a73a0ecc64f2d4c64a8"
+    },
+    {
+      "local_sha256": "3135f33102d71f03ba6ce49915086c5f6800f029ca4fd97c04e8cbf72af18bdf",
+      "path": "include/myvmp/vmisa/superoperator.hpp",
+      "status": "modified",
+      "upstream_sha256": "287ef6f52cace9f3b3954929a3ab68fdb0c9609ca7d654de76c55288ade3eaf8"
+    },
+    {
+      "local_sha256": "584b81e24b9b46f0dcba3bc3f618e896beca0e1ae205b378385834fe0fbb3093",
+      "path": "runtime/aarch64_codec_constants.inc",
+      "status": "added",
+      "upstream_sha256": null
+    },
+    {
+      "local_sha256": "1463e89537176005455a467cba19b5f50ad5cf521819d5c42dbaa0fc80ec0dff",
+      "path": "runtime/aarch64_dispatch_constants.inc",
+      "status": "added",
+      "upstream_sha256": null
+    },
+    {
+      "local_sha256": "c17b842a615b9973c38c15f024f5033a2ab8d8d194e274841e93725221977555",
+      "path": "runtime/aarch64_field_codec.inc",
+      "status": "added",
+      "upstream_sha256": null
+    },
+    {
+      "local_sha256": "a081e98f7cbdb2ab200729cb88eb959969a410faa8a5677f691ef4f45f964808",
+      "path": "runtime/aarch64_state_bridge.inc",
+      "status": "added",
+      "upstream_sha256": null
+    },
+    {
+      "local_sha256": "c027dd55536a9235963078a719185f1c917d3c5a9ac8c62485c325f2de236112",
+      "path": "runtime/aarch64_vm.S",
+      "status": "modified",
+      "upstream_sha256": "9a46493f5cef0e93829818026e142d40ab69d99743818f9fc0b45c2209392678"
+    },
+    {
+      "local_sha256": "2fd0fe1428ef388e7d2c41c3a198b29df2982711bad78766de02830bec28c2c1",
+      "path": "runtime/arm32_vm.S",
+      "status": "unchanged",
+      "upstream_sha256": "2fd0fe1428ef388e7d2c41c3a198b29df2982711bad78766de02830bec28c2c1"
+    },
+    {
+      "local_sha256": "adcde6cf50941a4ee34d3b278ae4d5d4d731c3935516e2e890ca1c9ee25472a5",
+      "path": "runtime/riscv64_vm.S",
+      "status": "unchanged",
+      "upstream_sha256": "adcde6cf50941a4ee34d3b278ae4d5d4d731c3935516e2e890ca1c9ee25472a5"
+    },
+    {
+      "local_sha256": "d2798ead713624730255e60b65493f1428cdd09e5233826911e062a9c5dacd9c",
+      "path": "src/arm32/decoder.cpp",
+      "status": "unchanged",
+      "upstream_sha256": "d2798ead713624730255e60b65493f1428cdd09e5233826911e062a9c5dacd9c"
+    },
+    {
+      "local_sha256": "8ec706ff3388f233e768cfadf500b0697131975d33dbdcb1caf0d1a9fc438914",
+      "path": "src/arm64/decoder.cpp",
+      "status": "modified",
+      "upstream_sha256": "dea4cc7c968da82dd0292bf699c131ed1e5777edbeecf94825ef91fc90ad247c"
+    },
+    {
+      "local_sha256": "ad1edc57a1aefcee3bc8cd205ff8779ec89093f76c46be5134d6cfef920db3fe",
+      "path": "src/bytecode/bytecode.cpp",
+      "status": "modified",
+      "upstream_sha256": "c0dd79ed4b852f713dbd93571d993601e04898676f2d0e3aba7be61a2f7247cf"
+    },
+    {
+      "local_sha256": "44661f57bc349a3c6985ee38dbec7233f1a2102585b3c69e3e7b16ca8d59a0e6",
+      "path": "src/elf/elf.cpp",
+      "status": "modified",
+      "upstream_sha256": "d8749d539e99c5ee0db6dceb27b7bf3a23a22a31890daf523abb5d9dfdceaebd"
+    },
+    {
+      "local_sha256": "324b65627f215efa9e6f4c4fa341ab1b6632f699a44b0fc874b8211022304b6f",
+      "path": "src/elf/patch_plan.cpp",
+      "status": "unchanged",
+      "upstream_sha256": "324b65627f215efa9e6f4c4fa341ab1b6632f699a44b0fc874b8211022304b6f"
+    },
+    {
+      "local_sha256": "4f5be10ef6b817627e9c1dc1f71dbd20bac2afba9ad8188cdf9c51efa84cd330",
+      "path": "src/ir/analysis.cpp",
+      "status": "modified",
+      "upstream_sha256": "7a85d2af6e5367fd9db93586c6412c3b307ef7b02ebfb5c58eb3db8dc2df0fa0"
+    },
+    {
+      "local_sha256": "3e1c5085c092b223906842451408655a5b445112ccdc8be53838f89f1a997366",
+      "path": "src/ir/ir.cpp",
+      "status": "modified",
+      "upstream_sha256": "9ff52a2c29cc0a32d806464f72c7a21db39b6f71354f866faddf611a0f4cb2f9"
+    },
+    {
+      "local_sha256": "517e1b1e666cba2239a1615ef41d55aef3b8d2dfeba09f119f0ff6921cda79cc",
+      "path": "src/patch/aarch64_trampoline.cpp",
+      "status": "modified",
+      "upstream_sha256": "64937d6ac8ac827bddb60be87080b681a9976977ab224ac4f53f6c8fbc53a637"
+    },
+    {
+      "local_sha256": "d2d9b8e14dc7f16399f5cd549c582296af6db7f3a5b6cf18cf893d7f743dbb27",
+      "path": "src/patch/arm32_elf_writer.cpp",
+      "status": "unchanged",
+      "upstream_sha256": "d2d9b8e14dc7f16399f5cd549c582296af6db7f3a5b6cf18cf893d7f743dbb27"
+    },
+    {
+      "local_sha256": "ee032f7d008f45a101a04d3f3564b458f8e5ec0096bab77ba82ec8b999b79076",
+      "path": "src/patch/arm32_trampoline.cpp",
+      "status": "unchanged",
+      "upstream_sha256": "ee032f7d008f45a101a04d3f3564b458f8e5ec0096bab77ba82ec8b999b79076"
+    },
+    {
+      "local_sha256": "3cb35acad853b8a3c3b1b356a4415a3576185f43f1ed9768d21285bf8f4322c6",
+      "path": "src/patch/elf_writer.cpp",
+      "status": "modified",
+      "upstream_sha256": "dcafba8b4b4a6bfb1ff4fc7cb0a3a36e9c5cd3eaeb4d8fd3585fc5a0f7aa38b6"
+    },
+    {
+      "local_sha256": "aadc4908f883bc7d9f0c9b5615642be7962416f9f76eda9e568e1d651dfce880",
+      "path": "src/patch/riscv64_trampoline.cpp",
+      "status": "unchanged",
+      "upstream_sha256": "aadc4908f883bc7d9f0c9b5615642be7962416f9f76eda9e568e1d651dfce880"
+    },
+    {
+      "local_sha256": "4ac175461bf993c53ad0d48479409e90f33e753225dbb60949f4a4a27dc837b5",
+      "path": "src/protect/aarch64.cpp",
+      "status": "modified",
+      "upstream_sha256": "14ec48848ddde934a05947f1f831eb5ff76e2e0658ff1fea319342aebcb29dce"
+    },
+    {
+      "local_sha256": "913bbad4995bc37908d03988c7f420662fd83ea43f5160dbd913ae710a632451",
+      "path": "src/protect/arm32.cpp",
+      "status": "unchanged",
+      "upstream_sha256": "913bbad4995bc37908d03988c7f420662fd83ea43f5160dbd913ae710a632451"
+    },
+    {
+      "local_sha256": "c64006e0580317f0d1d6dd576df153920481138f3c0191291a5628dc7c92ed55",
+      "path": "src/protect/riscv64.cpp",
+      "status": "unchanged",
+      "upstream_sha256": "c64006e0580317f0d1d6dd576df153920481138f3c0191291a5628dc7c92ed55"
+    },
+    {
+      "local_sha256": "719e3f1a050d394d8ba2a6dfb4114760b54be45cb77cebcf431655d3f3dfde7e",
+      "path": "src/protect/sidecar.cpp",
+      "status": "unchanged",
+      "upstream_sha256": "719e3f1a050d394d8ba2a6dfb4114760b54be45cb77cebcf431655d3f3dfde7e"
+    },
+    {
+      "local_sha256": "09478e5ababdf7657f5ab15de207359607d7e47f86a3a731eabecce8382f3a76",
+      "path": "src/riscv64/decoder.cpp",
+      "status": "unchanged",
+      "upstream_sha256": "09478e5ababdf7657f5ab15de207359607d7e47f86a3a731eabecce8382f3a76"
+    },
+    {
+      "local_sha256": "26ddfa484cefa83f29ccbac4f1848f475986f7f186c873cd7ebd67718bb9e9c5",
+      "path": "src/runtime/aarch64.cpp",
+      "status": "modified",
+      "upstream_sha256": "86371ca037c5e37b289799e4cc45fb0a544497d40611ccecf78a2e964bcbc9e3"
+    },
+    {
+      "local_sha256": "2d093a3c4218dce672d47ad2e0a5b4599ffd8216f7007a7374536da2a9fcd599",
+      "path": "src/runtime/arm32.cpp",
+      "status": "unchanged",
+      "upstream_sha256": "2d093a3c4218dce672d47ad2e0a5b4599ffd8216f7007a7374536da2a9fcd599"
+    },
+    {
+      "local_sha256": "9a4910191e29a8004827d1251f298d18fd8044d30c3f437f5ba8535edeee170e",
+      "path": "src/runtime/profile_tables.cpp",
+      "status": "unchanged",
+      "upstream_sha256": "9a4910191e29a8004827d1251f298d18fd8044d30c3f437f5ba8535edeee170e"
+    },
+    {
+      "local_sha256": "9f71354d2913f0c21c88619b737381cf2ab245859a09e34c84428375fbe2fd25",
+      "path": "src/runtime/riscv64.cpp",
+      "status": "unchanged",
+      "upstream_sha256": "9f71354d2913f0c21c88619b737381cf2ab245859a09e34c84428375fbe2fd25"
+    },
+    {
+      "local_sha256": "40ebdb9e8f800d0fa2533254a31ee09ccdf579990b5f8f8354cd8fb3692e7317",
+      "path": "src/vm/multi_vm.cpp",
+      "status": "modified",
+      "upstream_sha256": "590c06c7ec95b10af45db0951400d51d5c60f27584234012458586fd178fb2a1"
+    },
+    {
+      "local_sha256": "36e18f907a2bbf2829f22e31a383fd7c9281f4a3cf25f9d54244ff99a13da72a",
+      "path": "src/vm/state_encoding.cpp",
+      "status": "unchanged",
+      "upstream_sha256": "36e18f907a2bbf2829f22e31a383fd7c9281f4a3cf25f9d54244ff99a13da72a"
+    },
+    {
+      "local_sha256": "bdfa12b712989b64f6d33ffcf9c578abe5b49cb5ae19f1fc0bf5c3e238d32ad9",
+      "path": "src/vm/vm.cpp",
+      "status": "modified",
+      "upstream_sha256": "248553b51dd09ce48f9c9286237d73ce6958ed9518edbcb98364aa2495d430e4"
+    },
+    {
+      "local_sha256": "504863ebdac175360bcd9d61dbabacba7c011616b580a4ef8f71e48624b0035b",
+      "path": "src/vmisa/function_isa.cpp",
+      "status": "modified",
+      "upstream_sha256": "08ce30c20c6c08f692cec6b2a20f6839fa2e5a7fa729bffa14415b192b7532ec"
+    },
+    {
+      "local_sha256": "8a372e8aa046a5eef06f60403f85246644c318b0bea986b669f759948fb55353",
+      "path": "src/vmisa/superoperator.cpp",
+      "status": "unchanged",
+      "upstream_sha256": "8a372e8aa046a5eef06f60403f85246644c318b0bea986b669f759948fb55353"
+    }
+  ],
+  "hash_normalization": "UTF-8 without BOM; LF",
+  "modified_date": "2026-12-06",
+  "schema": 1,
+  "upstream": "https://github.com/TephrocactusMYC/myVMP"
+}

@@ -1,0 +1,1563 @@
+{
+  "date": "2026-12-06",
+  "files": {
+    ".env.example": {
+      "bytes": 163,
+      "mode": "0644",
+      "sha256": "c6315b38108c995801c15f9ba1b5393b71bd1a87c6b65cd519f21a44b272f317"
+    },
+    ".gitattributes": {
+      "bytes": 70,
+      "mode": "0644",
+      "sha256": "b6d1df8f4e8fb64b13975fbb655e86363d5878a6895178bd2a7b5c3df619480f"
+    },
+    ".github/workflows/ci.yml": {
+      "bytes": 1546,
+      "mode": "0644",
+      "sha256": "1322e59cb5350738706fa146443efc026b0b6238ad332109cd6bb73c456f5cab"
+    },
+    ".gitignore": {
+      "bytes": 190,
+      "mode": "0644",
+      "sha256": "d441ddb0fff04bed81b54179cb039d7db91a30e43b621e678771cd2e285d0f44"
+    },
+    "CHANGELOG.md": {
+      "bytes": 826,
+      "mode": "0644",
+      "sha256": "8d8bab0a0d972f15d1c5c75a5e688dd779bcfafa95d686514824d1e30e2ac610"
+    },
+    "CMakeLists.txt": {
+      "bytes": 898,
+      "mode": "0644",
+      "sha256": "40697b7b4524f988fb6173c2ac6e4078dbc07a78bde5092bd5b15e846b1a05a8"
+    },
+    "CONTRIBUTING.md": {
+      "bytes": 1483,
+      "mode": "0644",
+      "sha256": "d77b0438edeb276aaec3c398fc475faa3eeb6d58a8c04178d657fa1896213d63"
+    },
+    "LICENSE": {
+      "bytes": 35147,
+      "mode": "0644",
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+    },
+    "NOTICE": {
+      "bytes": 702,
+      "mode": "0644",
+      "sha256": "4575852d369b1fc06d4a2f59cdc790ec8f560d736ef2e05387af94bb26b04c5d"
+    },
+    "README.md": {
+      "bytes": 6617,
+      "mode": "0644",
+      "sha256": "6fc316074e7c60be2365ac8f2424262f59d1e7d5a910c9a92bb7f299b0c3f61f"
+    },
+    "SBOM.spdx.json": {
+      "bytes": 226088,
+      "mode": "0644",
+      "sha256": "1fa59ea6e36aa35fdcd300e15c14fd9124be51ba7941d6b60bf24b97d071cb15"
+    },
+    "SECURITY.md": {
+      "bytes": 883,
+      "mode": "0644",
+      "sha256": "ee26b0328c1a6aba0e39afc59be9d32f0f86ad35d26c491c50fc4cb4b0171cfa"
+    },
+    "THIRD_PARTY_NOTICES.md": {
+      "bytes": 1492,
+      "mode": "0644",
+      "sha256": "bb534edcc698c82eeb501ad77a99cf872f73a4b5757893c08e7eb8b759147d7a"
+    },
+    "VERSION": {
+      "bytes": 10,
+      "mode": "0644",
+      "sha256": "c2ef39e09593cca70be98a0fb0ab435b53e2eb3c3d4e812cd7d43794eafa7728"
+    },
+    "android/.gitattributes": {
+      "bytes": 121,
+      "mode": "0644",
+      "sha256": "6d1a77b21aa1beb15c0365b38be90ef4d582902147627b40278f38c7f6e49dd9"
+    },
+    "android/CONTEXTS.md": {
+      "bytes": 7360,
+      "mode": "0644",
+      "sha256": "67a56bc42f9c488081caa2a430a102e555641e56f78b46d8eba741d90f31ff05"
+    },
+    "android/LICENSE": {
+      "bytes": 35147,
+      "mode": "0644",
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+    },
+    "android/README.md": {
+      "bytes": 3137,
+      "mode": "0644",
+      "sha256": "98befe946d1edda871d3c599949c256a3cade29f9f21aa49a1d0d77f9baf9fd8"
+    },
+    "android/VALIDATION.md": {
+      "bytes": 2825,
+      "mode": "0644",
+      "sha256": "de0956a3efb657527164eb38cfb253899aabd2482c442eb61c50874cb2e63305"
+    },
+    "android/abi_contract.py": {
+      "bytes": 4833,
+      "mode": "0644",
+      "sha256": "3df82674a203cda784b01c9002550ef7f695093e0f29af1d26d3dd1bb809f169"
+    },
+    "android/backend/build.sh": {
+      "bytes": 357,
+      "mode": "0755",
+      "sha256": "5a1f4e050fba6dd56a978d78229ab00a6a6c8f3c1ddc3746f73eb6ef208b7eb8"
+    },
+    "android/backend/codec/README.md": {
+      "bytes": 1311,
+      "mode": "0644",
+      "sha256": "c10c4b66282f33ed0501ff2fcc650de0851c251921f205562574ca5bbd2bdf0b"
+    },
+    "android/backend/codec/cfg.hpp": {
+      "bytes": 1972,
+      "mode": "0644",
+      "sha256": "4a44b2c2d450e99724eb19211cba88c666da5bd47a082a6ad38764d7bd9180af"
+    },
+    "android/backend/codec/constants.hpp": {
+      "bytes": 1278,
+      "mode": "0644",
+      "sha256": "fff07d4338414a0ae1746d6e319880882b6187510230b95d7f2ab712779c89e9"
+    },
+    "android/backend/codec/field.hpp": {
+      "bytes": 5762,
+      "mode": "0644",
+      "sha256": "ad851c474eeeeac151e7082cc045f5c6e6244d4662582b6ca15639417fd89402"
+    },
+    "android/backend/codec/spec.json": {
+      "bytes": 648,
+      "mode": "0644",
+      "sha256": "949ec36647255f48c52ec88cabec68ad4feda992957278e8a1d253c1d6c7f5f1"
+    },
+    "android/backend/codegen/README.md": {
+      "bytes": 2833,
+      "mode": "0644",
+      "sha256": "93090b63b32d70fff493949d44c97d9bcadee831f374a583d6edb4bc970db4a1"
+    },
+    "android/backend/codegen/a64.hpp": {
+      "bytes": 15793,
+      "mode": "0644",
+      "sha256": "80adf93e3531fa88c6f11b7931bd4961b71d51ed155eb84ac885f9a57074055e"
+    },
+    "android/backend/codegen/allocation.hpp": {
+      "bytes": 2153,
+      "mode": "0644",
+      "sha256": "b38f4c606081490328af71d138f20bc06a7fb0e7d96462897a4b24cd364bd081"
+    },
+    "android/backend/codegen/dispatch.hpp": {
+      "bytes": 10088,
+      "mode": "0644",
+      "sha256": "e45a1c08ea2dc7f2fae166b3700545b27480bad183df3eb68d77fb5229f1a364"
+    },
+    "android/backend/codegen/entry.hpp": {
+      "bytes": 2824,
+      "mode": "0644",
+      "sha256": "16f4059ada6681458139c0fc79a310b31fd3fbcead957eaa3e17a354641a2bb7"
+    },
+    "android/backend/codegen/handler.hpp": {
+      "bytes": 7308,
+      "mode": "0644",
+      "sha256": "9bbb99d5025d8b2f9effa67c7b7114dabe79732c03c256b5f708223a16fb3e0f"
+    },
+    "android/backend/codegen/layout.hpp": {
+      "bytes": 1333,
+      "mode": "0644",
+      "sha256": "6ce607c68b1e87efb63aa149fc502ca048e4e8a9feaa67076b979ec54fe5161e"
+    },
+    "android/backend/codegen/layout_constants.hpp": {
+      "bytes": 726,
+      "mode": "0644",
+      "sha256": "6022d5f913504096de047ca15f0e7b49b1617584c911545434a217f3cc508bfd"
+    },
+    "android/backend/codegen/layout_spec.json": {
+      "bytes": 319,
+      "mode": "0644",
+      "sha256": "5da15bd24427da85db382867dfb2a3d28e45b6c4436559e56c7849db844f2f1f"
+    },
+    "android/backend/codegen/mutation.hpp": {
+      "bytes": 5424,
+      "mode": "0644",
+      "sha256": "c258ff221182481b4c9da20ae1ff5f5c6abf054a00c15e9f5f79d4fd86420d4c"
+    },
+    "android/backend/codegen/patch.hpp": {
+      "bytes": 1726,
+      "mode": "0644",
+      "sha256": "5c76b01560ab7ab3b9b5763fd3f9f1a0bc5e4247f07a27bc0a3273617685d841"
+    },
+    "android/backend/main.cpp": {
+      "bytes": 25369,
+      "mode": "0644",
+      "sha256": "8fa2f5b96742dd2636ea3759ef736ff9e0fb8d990e477762580397f2282a6e71"
+    },
+    "android/backend/stack_analysis.hpp": {
+      "bytes": 15436,
+      "mode": "0644",
+      "sha256": "0a4ad98cf865c22686e64cc1c6037439d8de9184f00e42b0c419293c55a903b5"
+    },
+    "android/catprotect_android.py": {
+      "bytes": 39681,
+      "mode": "0644",
+      "sha256": "301a47c022ff9c170498192db9e3e3facb9366d7b88a7f25a1af5d404a19777d"
+    },
+    "android/elf_metadata.py": {
+      "bytes": 16833,
+      "mode": "0644",
+      "sha256": "eaf11bc511282fb2f64d1d74486a291651453ddbb652894e2e9af1aa3ab18647"
+    },
+    "android/examples/AndroidManifest.xml": {
+      "bytes": 574,
+      "mode": "0644",
+      "sha256": "96b15f6b3b91077654491f9ba3ba66ffe90709355b6dc7725577793cd0b792f7"
+    },
+    "android/examples/MainActivity.java": {
+      "bytes": 1473,
+      "mode": "0644",
+      "sha256": "07241c174d3b4831bb4db37355f93b5a6f8a9b6b02452eac3155bcc91ae5f386"
+    },
+    "android/examples/jni_bytes.c": {
+      "bytes": 1160,
+      "mode": "0644",
+      "sha256": "ba34eddb3c97b9d212bd6b52be274ca16bd70698bd3deb10d2b2f6caacba7ea9"
+    },
+    "android/examples/jni_utf.c": {
+      "bytes": 978,
+      "mode": "0644",
+      "sha256": "8c658a64cd63d5aca6de3f2341174864a9be17dd5d09e2782a35cc8b62593aeb"
+    },
+    "android/examples/native.S": {
+      "bytes": 2091,
+      "mode": "0644",
+      "sha256": "3b4049b7dd252e2d753588d141bd5666c5becfd4535eaaeb0092108f94905765"
+    },
+    "android/examples/ndk/AndroidManifest.xml": {
+      "bytes": 575,
+      "mode": "0644",
+      "sha256": "9f4b0c473f2245e6bbaf463d7ff65318b9fcf2ac574ad60561cf352091c36aa2"
+    },
+    "android/examples/ndk/MainActivity.java": {
+      "bytes": 1214,
+      "mode": "0644",
+      "sha256": "9e3939256db97503005c9d9390b79e1ab6cd96fa780e6219c148adea33f95198"
+    },
+    "android/examples/ndk/corpus.cpp": {
+      "bytes": 1276,
+      "mode": "0644",
+      "sha256": "bbbc806ed84a78d071f634a27fcec823919d1099612b9ce533449b0d4aa5060b"
+    },
+    "android/examples/ndk/corpus_c.c": {
+      "bytes": 223,
+      "mode": "0644",
+      "sha256": "952bcb9a55ca4f6333c3cb25eedaa1392ebc3d766d9dadb96e9364409fdef069"
+    },
+    "android/examples/portable.c": {
+      "bytes": 681,
+      "mode": "0644",
+      "sha256": "20f239d0d12ef0f797db449eff574cfd4acf48fd6b03f85b1ed2b132508eac71"
+    },
+    "android/examples/selection.json": {
+      "bytes": 516,
+      "mode": "0644",
+      "sha256": "707aaecdb8c3c4cae275e29a4c9caeed7099d10d6b9bf0c53549eabb5a9ece3e"
+    },
+    "android/guard_injector.py": {
+      "bytes": 25822,
+      "mode": "0644",
+      "sha256": "ea832104b0895d95704fccfa8e3b7f7b31fbae40d975cd127e3af080283a596f"
+    },
+    "android/guest_eh.py": {
+      "bytes": 11883,
+      "mode": "0644",
+      "sha256": "cf9cfbfe7eb00b141ff68e699c4a29dd73c56d96c334f4e1f3cac03883a63605"
+    },
+    "android/jni_contracts.py": {
+      "bytes": 757,
+      "mode": "0644",
+      "sha256": "41ee0cb6fc0cab90b1980291df9606d4e2b8f77af6fca445d3032202fe4b4391"
+    },
+    "android/jni_tables.py": {
+      "bytes": 4730,
+      "mode": "0644",
+      "sha256": "434e384fe021649fc2ec96fbd11f7c190e42de8708648ab03ca947b32b688785"
+    },
+    "android/native_codegen.py": {
+      "bytes": 804,
+      "mode": "0644",
+      "sha256": "f7176b7d66453aa1f91307de9696e21767b552139c025aa12451c49b3854aaa8"
+    },
+    "android/native_mutation.py": {
+      "bytes": 6021,
+      "mode": "0644",
+      "sha256": "16f8d9b8452995fdab622904a34e9431f765c1e8feaf99a73292ea2d8c2d3edb"
+    },
+    "android/nonlocal_context.py": {
+      "bytes": 3188,
+      "mode": "0644",
+      "sha256": "d37794777beec59c7e0d2418aa63df66ae400e561e62a7690a01a665aa575b7e"
+    },
+    "android/runtime/BINARY-INJECTION.md": {
+      "bytes": 18928,
+      "mode": "0644",
+      "sha256": "70c1f8d918ac1b403ee4482dfdd793e29db25c0f40bf839c8696cfa8c18de43c"
+    },
+    "android/runtime/README.md": {
+      "bytes": 3580,
+      "mode": "0644",
+      "sha256": "aeabbb1ef7de1ecf154374074871d01e1fd86759ddf1ad6b5db50c1e6effe834"
+    },
+    "android/runtime/dynamic_jni.inc": {
+      "bytes": 5436,
+      "mode": "0644",
+      "sha256": "53774ff4017db35c8e381c9cee9a79c8eae5d3bbf03a39ae315c47d112506062"
+    },
+    "android/runtime/guest_eh.cpp": {
+      "bytes": 2594,
+      "mode": "0644",
+      "sha256": "0f3ca77bd528bf7b7b14f655219bae8ad38e7b411ed507f842227204ddbd679c"
+    },
+    "android/runtime/nonlocal.S": {
+      "bytes": 1504,
+      "mode": "0644",
+      "sha256": "a040f9b495556be9e2ad03bdb22734902b1527b0be845339e56404ed177cb3ab"
+    },
+    "android/runtime/nonlocal.c": {
+      "bytes": 13779,
+      "mode": "0644",
+      "sha256": "7512323fbb7ff5ce0134ff9f8fc43aa1392fc791f0e42b6840105ac4d74a0a06"
+    },
+    "android/runtime/nonlocal.h": {
+      "bytes": 1113,
+      "mode": "0644",
+      "sha256": "c00f40b514ecc277b12130fb14e0c1bc3ac7d71ae835ed7b38f480061f6681f9"
+    },
+    "android/runtime/signal_slots.inc": {
+      "bytes": 2139,
+      "mode": "0644",
+      "sha256": "8404458f4d3227e776a7589a2bb38ebdf2f1401fc83f37e4be2c74be73bb547c"
+    },
+    "android/runtime/stack_guard.c": {
+      "bytes": 11399,
+      "mode": "0644",
+      "sha256": "61be238507c6a44e102557301ea8d5bea4590ee82a1e6edc25528178244caf76"
+    },
+    "android/runtime/stack_guard.h": {
+      "bytes": 710,
+      "mode": "0644",
+      "sha256": "d061ccf9adeefb1256470e1b0862747a5ee4ddb59929103bf21f6b200ad7ef7f"
+    },
+    "android/runtime/tls_slots.inc": {
+      "bytes": 1801,
+      "mode": "0644",
+      "sha256": "3a56a9143a609ca6d2b3c65c7df3ee4753c6e3d3dfaddbcd4e3647427a3dc15a"
+    },
+    "android/runtime/unwind.cpp": {
+      "bytes": 2138,
+      "mode": "0644",
+      "sha256": "f20869a2d35559d814768c4f7e85beca2b47481351cc87f83b789527b469e7ca"
+    },
+    "android/tests/a06_completion_integration.py": {
+      "bytes": 9638,
+      "mode": "0644",
+      "sha256": "4d0cbe2d9527d580acf5583e9cb1b23d8df826d6fb8e94f4737626c87332209f"
+    },
+    "android/tests/a08_codegen_integration.py": {
+      "bytes": 3029,
+      "mode": "0644",
+      "sha256": "b306c16f36482450898bcafae0fbb2419d9e7ae55ccb2b5130f0629e35637c5c"
+    },
+    "android/tests/a08_codegen_probe.cpp": {
+      "bytes": 11702,
+      "mode": "0644",
+      "sha256": "10a003f2906bc16e708a77baf16bb4ca8e9f69bb9f7cc9511548344aac8fb258"
+    },
+    "android/tests/a08_entry_integration.py": {
+      "bytes": 6626,
+      "mode": "0644",
+      "sha256": "df3999e63dbe03a7a9b9d5081d95e525a274cf21941d3fcdca1a20f5dbefcf6b"
+    },
+    "android/tests/a08_entry_probe.cpp": {
+      "bytes": 5028,
+      "mode": "0644",
+      "sha256": "0265e0622969c460d58fec72258011f34f6e93b289c51d630fddfe32e7b77ec5"
+    },
+    "android/tests/a08_handler_integration.py": {
+      "bytes": 4582,
+      "mode": "0644",
+      "sha256": "0bd6b6f9ab9c2f90cc5a748b44795bd7bb63f94f7e62198479d0b746d6609f4a"
+    },
+    "android/tests/a08_handler_probe.cpp": {
+      "bytes": 6094,
+      "mode": "0644",
+      "sha256": "b675a41a601d68174c71fdfd770caab22e3906dce3acf155b93ac75dd8de5fa2"
+    },
+    "android/tests/a09_dispatch_integration.py": {
+      "bytes": 3190,
+      "mode": "0644",
+      "sha256": "c6a6a94cf020b564e6f80ac1ac3a820fef51b400c57f8549b88954bb193ec004"
+    },
+    "android/tests/a09_dispatch_probe.cpp": {
+      "bytes": 5324,
+      "mode": "0644",
+      "sha256": "fc9393ad7b4b3d818cf701951860073d59e172b42def0178e1230779e5c5a7ec"
+    },
+    "android/tests/a09_runtime_integration.py": {
+      "bytes": 6980,
+      "mode": "0644",
+      "sha256": "cd05fd0605f3ce2202c6986dae63970fb94056bd29e3d7f56fcab57a43ab6093"
+    },
+    "android/tests/a10_codec_integration.py": {
+      "bytes": 3393,
+      "mode": "0644",
+      "sha256": "6f7e0b4f33d76d93beb761e8fc56ffc7fde5deb208a51b05775379d14f321e0f"
+    },
+    "android/tests/a10_codec_probe.cpp": {
+      "bytes": 3830,
+      "mode": "0644",
+      "sha256": "7551196106988ccff9569b0bd8db582843ca3d7f22da31b02ad08ba550bed394"
+    },
+    "android/tests/a10_state_builder.cpp": {
+      "bytes": 5504,
+      "mode": "0644",
+      "sha256": "b5ab1c7079247fd0cd4c444ef922d75ead5c4f533393b7c72791339310aa55fb"
+    },
+    "android/tests/a10_state_integration.py": {
+      "bytes": 2415,
+      "mode": "0644",
+      "sha256": "adcc0500c2bc0af6aed89e00519a981153a2ccff61900444181a6350a223d63e"
+    },
+    "android/tests/a10_state_loader.cpp": {
+      "bytes": 2060,
+      "mode": "0644",
+      "sha256": "68d118ccdf191ad5579e8b86ecb1d7dafcdd2dab21d3b83f5207b58999c970d4"
+    },
+    "android/tests/a11_layout_integration.py": {
+      "bytes": 3394,
+      "mode": "0644",
+      "sha256": "f2bdeceda475b0d780410a8a796686026dd33172cf4dead887faf8dfd215a4bb"
+    },
+    "android/tests/a11_layout_probe.cpp": {
+      "bytes": 2412,
+      "mode": "0644",
+      "sha256": "9c7f20e2e4dc9f5740bd0007d9c261bce6ea9519be652d3e70091ecbb0d741ce"
+    },
+    "android/tests/a11_matrix_builder.cpp": {
+      "bytes": 3482,
+      "mode": "0644",
+      "sha256": "27549e356787efe9706219a0f22d0f1c6b6e9383c9284582f26f02f109fa8541"
+    },
+    "android/tests/a11_matrix_integration.py": {
+      "bytes": 2404,
+      "mode": "0644",
+      "sha256": "1c0f5129e5362711134e30dbeab1e4ba65b051c28925f6e829e6ccef301b918d"
+    },
+    "android/tests/a11_matrix_loader.cpp": {
+      "bytes": 2770,
+      "mode": "0644",
+      "sha256": "604cc96468155ef2ea10a6a06a4360b7ac4d9044c70ee3c6910cdd8cad4a4cae"
+    },
+    "android/tests/a12_fusion_builder.cpp": {
+      "bytes": 3804,
+      "mode": "0644",
+      "sha256": "5d4d6597e2c5cdd819d99ec264c5426dba4669fa1f79c14944077a4e2fed86fb"
+    },
+    "android/tests/a12_fusion_integration.py": {
+      "bytes": 2050,
+      "mode": "0644",
+      "sha256": "3632f5a285cedb76c858123431aa224bce7a65f5cd933ce93a9b5d041d0b0501"
+    },
+    "android/tests/a12_fusion_loader.cpp": {
+      "bytes": 3069,
+      "mode": "0644",
+      "sha256": "f05497889ef128f15f68903dd1053309cfd620eb629fa0aa6ebfce59a39970cc"
+    },
+    "android/tests/a12_state_integration.py": {
+      "bytes": 1743,
+      "mode": "0644",
+      "sha256": "74a5939f63d91ba00736c453f30b2cb2bae734b156313eca681d89d344a11ff6"
+    },
+    "android/tests/a12_state_probe.cpp": {
+      "bytes": 4261,
+      "mode": "0644",
+      "sha256": "d269ef519b3c83c75bd9150e30530ef5b034cdabba58acea31d15b3e4094f7f9"
+    },
+    "android/tests/a13_modes_integration.py": {
+      "bytes": 3948,
+      "mode": "0644",
+      "sha256": "90d3e22d9477a9980834af695a6f9add7505fab29e1f4ff4fd0d0cfb7a14e375"
+    },
+    "android/tests/a13_mutation_integration.py": {
+      "bytes": 1713,
+      "mode": "0644",
+      "sha256": "ec57256b144f54a1c9846c42584af169756ce032f7fadb3c98c15c2b1845b8cf"
+    },
+    "android/tests/a13_mutation_probe.cpp": {
+      "bytes": 3572,
+      "mode": "0644",
+      "sha256": "9c81b53a8d6369f421a77564de77422365c0c291f94d6cd50183b031f1555c6c"
+    },
+    "android/tests/a14_fp_abi_integration.py": {
+      "bytes": 6923,
+      "mode": "0644",
+      "sha256": "10f0ef29bb0c7ea2ccd5595c0f70932688652490741b59511a81636236ab3aba"
+    },
+    "android/tests/a14_fp_builder.cpp": {
+      "bytes": 1981,
+      "mode": "0644",
+      "sha256": "d5266206c6bcf8ffca59708040bf9480b09e2e0cbaa326a8ac9f5d9077dbbd8a"
+    },
+    "android/tests/a14_fp_integration.py": {
+      "bytes": 1504,
+      "mode": "0644",
+      "sha256": "169890dd6de8d240b9661577a8163e114796e1c33103f8681b1ad772717fd7c8"
+    },
+    "android/tests/a14_fp_loader.cpp": {
+      "bytes": 3199,
+      "mode": "0644",
+      "sha256": "46c10aaf68d0b46f18d83ccf77592efd70401ec78725c59d37d45a073da404f6"
+    },
+    "android/tests/a14_matrix_builder.cpp": {
+      "bytes": 1656,
+      "mode": "0644",
+      "sha256": "a351bbdbaba7a968110466992d0801733ec50148b0ff8bee7f13cc0b3cfea9ce"
+    },
+    "android/tests/a14_matrix_integration.py": {
+      "bytes": 4606,
+      "mode": "0644",
+      "sha256": "9e286d50d9b86b7009cd0682c454e617cba99c5bdae5a8da0599d051f69d885a"
+    },
+    "android/tests/a14_matrix_loader.cpp": {
+      "bytes": 3195,
+      "mode": "0644",
+      "sha256": "7f4332b7d33ca5d9271b2d7e0ba23961a4c0439259ef4865e69a0c35a31660bf"
+    },
+    "android/tests/a15_atomic_builder.cpp": {
+      "bytes": 974,
+      "mode": "0644",
+      "sha256": "10c04675be51b34c2eb3412acec431b6ea8958528d0788131ea857b87a3547e3"
+    },
+    "android/tests/a15_atomic_integration.py": {
+      "bytes": 1451,
+      "mode": "0644",
+      "sha256": "162cca47827e2ccce32857fe98bba056685785141f31674db5f37ba801067ebd"
+    },
+    "android/tests/a15_atomic_loader.cpp": {
+      "bytes": 1076,
+      "mode": "0644",
+      "sha256": "63758da7077eaf6df16a2b80e619b231648a693b0204fbd7674bace8b1ca5390"
+    },
+    "android/tests/a15_hardened_integration.py": {
+      "bytes": 6068,
+      "mode": "0644",
+      "sha256": "2cba500db4d730897bc4305c75b6143d4d916955de26146402fa33fb65455507"
+    },
+    "android/tests/a15_matrix_builder.cpp": {
+      "bytes": 1083,
+      "mode": "0644",
+      "sha256": "76df104d5ffb0b033e3a1729a956f6716af79f4b813894fbb4fe468f7926204f"
+    },
+    "android/tests/a15_matrix_integration.py": {
+      "bytes": 3335,
+      "mode": "0644",
+      "sha256": "6e7ccea54fec734ba41d6c5f31446d4aa4a6ce5d45343598f1f2b74647fffac9"
+    },
+    "android/tests/a15_matrix_loader.cpp": {
+      "bytes": 3748,
+      "mode": "0644",
+      "sha256": "bab9397d945ed705f1058fbf0ba06d0a93f78267d8c24684ca3cd7ad2b399602"
+    },
+    "android/tests/a16_unwind_integration.py": {
+      "bytes": 7534,
+      "mode": "0644",
+      "sha256": "c09107533077424d8b5a7061c876c06b21bd9a202a1eb755cd9abe9e047c8afb"
+    },
+    "android/tests/a18_guest_eh_integration.py": {
+      "bytes": 7240,
+      "mode": "0644",
+      "sha256": "58992a6b2bd6d9fd1436a2fab0ea25f6801da9402a32f8dda659acd97a299804"
+    },
+    "android/tests/a19_nonlocal_integration.py": {
+      "bytes": 14592,
+      "mode": "0644",
+      "sha256": "79f56c9b593edd079d2ffe846ff15b6d5ea7ae021c312745a797ef8f9eb49c7a"
+    },
+    "android/tests/a20_compiler_shapes_integration.py": {
+      "bytes": 3263,
+      "mode": "0644",
+      "sha256": "9dd8fd60c8109b53e14a09ca1eb7917e08af50f45779e52e68eac08bf727f528"
+    },
+    "android/tests/build_call_apk.py": {
+      "bytes": 36372,
+      "mode": "0644",
+      "sha256": "540c5db4c8f8d0c76e93ae6b109cdd2fabd22e8bcbeec4d465655b52fdc3e122"
+    },
+    "android/tests/build_context_apk.py": {
+      "bytes": 3709,
+      "mode": "0644",
+      "sha256": "807c3a8c2ce503987c02d8268a5f6d5c72b481e116aeb915141dad3ba99a7c40"
+    },
+    "android/tests/build_extended_apk.py": {
+      "bytes": 10518,
+      "mode": "0644",
+      "sha256": "04aa626329771f5171ee8cba99c7f6a7670a575de3449a368b857e041ce32efa"
+    },
+    "android/tests/build_optimized_calls.py": {
+      "bytes": 11322,
+      "mode": "0644",
+      "sha256": "aceb46acd5cc616b7831288e5fd4600cc19af7c8a607edea33b64da4e08edc40"
+    },
+    "android/tests/call_integration.py": {
+      "bytes": 11612,
+      "mode": "0644",
+      "sha256": "b7dde0feb934d9b7a2af2f835b5467b9ae1dcea428335dda72ed47861a3ff20f"
+    },
+    "android/tests/capability_integration.py": {
+      "bytes": 3807,
+      "mode": "0644",
+      "sha256": "b0f49aec01bff01ccf28b4300b57cbf4397aeca780a4e6cecfbe565f8681e6e5"
+    },
+    "android/tests/device_smoke.py": {
+      "bytes": 3010,
+      "mode": "0644",
+      "sha256": "5ad3a7cb98e2a8d1a68aeb8f2be57abde8a8824dad895efd64f4b54d1a82a4ae"
+    },
+    "android/tests/elf_integration.py": {
+      "bytes": 3140,
+      "mode": "0644",
+      "sha256": "2d4d94d9de6771be7e449c2535d1853a7bbccf98e70cef8e33d99f3b17d6f52f"
+    },
+    "android/tests/guard_injection_integration.py": {
+      "bytes": 6865,
+      "mode": "0644",
+      "sha256": "c254aba3385b29bc8557ca2043ac0aedb43d778c1244436b75b801ddce27b8e3"
+    },
+    "android/tests/indexed_ndk_corpus.py": {
+      "bytes": 4913,
+      "mode": "0644",
+      "sha256": "6f4113811f4f3e94350c1b1adda9495c2608a2d2f64fd2eef42a0c288addf445"
+    },
+    "android/tests/indexed_stack_integration.py": {
+      "bytes": 5788,
+      "mode": "0644",
+      "sha256": "fb5bacb9600674fd9c9fb9ce01c88ac93fc947023a9bd78be630a1d255331c10"
+    },
+    "android/tests/jni_bytes_fixture.py": {
+      "bytes": 1660,
+      "mode": "0644",
+      "sha256": "4d5f7d55a4ea7db7ce61e10c350d0b4505f01543911829d21716c7e186533165"
+    },
+    "android/tests/jni_bytes_integration.py": {
+      "bytes": 8353,
+      "mode": "0644",
+      "sha256": "1fc3322532c316133da267a9d1c6bca5fab2846ef0845585a7b2332e8238fe89"
+    },
+    "android/tests/jni_slot_integration.py": {
+      "bytes": 8505,
+      "mode": "0644",
+      "sha256": "051ebb6c969509908a5aab3cb32dc9955bb039d65b5e7f6853eb196ef679ed76"
+    },
+    "android/tests/jni_table_integration.py": {
+      "bytes": 7447,
+      "mode": "0644",
+      "sha256": "eb71f6f3e26ae788aac5dbb76a29074fc6a673513b85edc903783b21005c28d7"
+    },
+    "android/tests/jni_utf_fixture.py": {
+      "bytes": 3274,
+      "mode": "0644",
+      "sha256": "bc9f4d04cd3c6e337ec77f63d94c4d28af709d552896c062d2c265dff61b336a"
+    },
+    "android/tests/jni_utf_integration.py": {
+      "bytes": 7338,
+      "mode": "0644",
+      "sha256": "985f3fab951b7cb6378b72964a204daca27f69f8999251f03b3844f1ec3e4581"
+    },
+    "android/tests/loader.c": {
+      "bytes": 2806,
+      "mode": "0644",
+      "sha256": "40de1d09266bd3ed39117d0a5e2f98df3b52f0b1ef0142edc40daf3688aa955f"
+    },
+    "android/tests/metadata_integration.py": {
+      "bytes": 4388,
+      "mode": "0644",
+      "sha256": "e07fd8a474e4f28c30ff0ea646b75a9ce53dc183597dc6d87de8147d03eee3d0"
+    },
+    "android/tests/pthread_integration.py": {
+      "bytes": 10322,
+      "mode": "0644",
+      "sha256": "faa9006cccd70d89c2e5692133a782f794abe25c090cc558a0592a8d149c409e"
+    },
+    "android/tests/replay_stack_proofs.py": {
+      "bytes": 2191,
+      "mode": "0644",
+      "sha256": "cebbbb31004b775ece7ad5cd98edd5d5754c35c45372bf0c1ccc5f6969c118e3"
+    },
+    "android/tests/run_stack_checks.py": {
+      "bytes": 904,
+      "mode": "0644",
+      "sha256": "e0c4ecddb2d452ea95343074bc8dbca307b0aadbba751b8dc9b757b0aa227249"
+    },
+    "android/tests/stack_analysis_checks.cpp": {
+      "bytes": 3237,
+      "mode": "0644",
+      "sha256": "29d92e31f4f8fecee7537431e57b1536c08ec241cb3fb696d58ee23e26732f34"
+    },
+    "android/tests/stack_boundary_integration.py": {
+      "bytes": 6495,
+      "mode": "0644",
+      "sha256": "44367869704f8f49db156e106c05941cd14057e284df50d1c77e7b29772276d8"
+    },
+    "android/tests/test_a07_admission.py": {
+      "bytes": 3707,
+      "mode": "0644",
+      "sha256": "8e07b379ac043d22118b089be89a4269d993486c186cbec71ffa1b36521e7dd8"
+    },
+    "android/tests/test_a08_admission.py": {
+      "bytes": 1859,
+      "mode": "0644",
+      "sha256": "1ba1d6db5943d3cd41068c87fd959a7fe46a599ae827ff2b81499446fce453b9"
+    },
+    "android/tests/test_a09_admission.py": {
+      "bytes": 1579,
+      "mode": "0644",
+      "sha256": "8255fa5f2c675e69de75ae57ca32f729378e7d63d065d752232d61eb128373d8"
+    },
+    "android/tests/test_a09_dispatch.py": {
+      "bytes": 2220,
+      "mode": "0644",
+      "sha256": "12d3b38c2444771655113a017d44811605f7c6c694ee6f6358d90791d9f61c1c"
+    },
+    "android/tests/test_a10_admission.py": {
+      "bytes": 1509,
+      "mode": "0644",
+      "sha256": "28fe5dc81a4f348d6dcdc448f743086023936ffb696c1ddc50433f7c732ff25f"
+    },
+    "android/tests/test_a10_codec.py": {
+      "bytes": 2935,
+      "mode": "0644",
+      "sha256": "f8e12dbb7695e67059b74957493eb6b21d3950755092e33b9301c85106dca5db"
+    },
+    "android/tests/test_a12_state.py": {
+      "bytes": 1809,
+      "mode": "0644",
+      "sha256": "c876d7700dbe45afc57c1336ed7785d34f4c5135645212dfa0c6e678ae50d0c2"
+    },
+    "android/tests/test_a13_modes.py": {
+      "bytes": 2773,
+      "mode": "0644",
+      "sha256": "6305c73d2142ad08efa51ea76929c58117d9ff34b26235fb8196afd34662f95b"
+    },
+    "android/tests/test_a14_fp_abi.py": {
+      "bytes": 1294,
+      "mode": "0644",
+      "sha256": "a826020b3f799a47feb7a7e56ba48ac817c54f0bac0e0bf68db6f9b999c42d33"
+    },
+    "android/tests/test_abi_contract.py": {
+      "bytes": 2732,
+      "mode": "0644",
+      "sha256": "7ac9094ecd0ab2cebc6d1fccc64684e38569a51d3559bc7b42cdf96764616fce"
+    },
+    "android/tests/test_elf_metadata.py": {
+      "bytes": 7627,
+      "mode": "0644",
+      "sha256": "b5ca353f417f665365ffc584181aecd74fecca6bb6726fa2bf411d664e827cda"
+    },
+    "android/tests/test_guest_eh_metadata.py": {
+      "bytes": 2989,
+      "mode": "0644",
+      "sha256": "3d71d1ea6edfe21e0a58e921c4cca942ca429ef48d040ba7a736ea2ef4fe5111"
+    },
+    "android/tests/test_jni_tables.py": {
+      "bytes": 1155,
+      "mode": "0644",
+      "sha256": "62b2a1770ce9e63b787255743be43fc51aec99d059322ad598aebd65034766a1"
+    },
+    "android/tests/test_packaging.py": {
+      "bytes": 5448,
+      "mode": "0644",
+      "sha256": "4a64ba6d87c5d38aedc2fefacfcc78d9a0295865d5e530c7a9c3931baeec7906"
+    },
+    "android/tests/test_product_admission.py": {
+      "bytes": 2413,
+      "mode": "0644",
+      "sha256": "a92a8d058ef6d255aecdf6b211d9e114d2a4604515ba95e2387bbffea1a34ed5"
+    },
+    "android/tests/test_release_audit.py": {
+      "bytes": 1238,
+      "mode": "0644",
+      "sha256": "9cc234001a4d85d3ec74a574673f96f667f0bd6dabb9a4c240ea367397a48fc4"
+    },
+    "android/tests/test_runtime_roles.py": {
+      "bytes": 1277,
+      "mode": "0644",
+      "sha256": "9ae8dd10d6c701a23822c5dcbf388cdc8a4277d3b6946e0d54bb9750bfb85307"
+    },
+    "android/tests/test_source_export.py": {
+      "bytes": 5952,
+      "mode": "0644",
+      "sha256": "bc8d5a60d240ea067074c0022e1263ad90f9be088962c0e414856ebfb2e843b9"
+    },
+    "android/tests/thread_budget_integration.py": {
+      "bytes": 13302,
+      "mode": "0644",
+      "sha256": "0165aaa470707c74fc13a8d6dc045bcef8970578a09b635b4172a44167778aa7"
+    },
+    "android/tests/thread_entry_integration.py": {
+      "bytes": 9111,
+      "mode": "0644",
+      "sha256": "6032381ce099b7f19312846e2e5368a22f495fb7063de9cd3aa537068608fb01"
+    },
+    "android/tests/thread_pointer_integration.py": {
+      "bytes": 9190,
+      "mode": "0644",
+      "sha256": "70e98b1283c204ee6aa3e58c48dd2a5727f5502ab16e01e79552e0da6c8e9265"
+    },
+    "android/tests/tls_destructor_integration.py": {
+      "bytes": 10521,
+      "mode": "0644",
+      "sha256": "b1d7408e04179b98295d71471d049adc39cb508c27bb2429d0c42b84fb650212"
+    },
+    "android/tests/tst_immediate_regression.py": {
+      "bytes": 5429,
+      "mode": "0644",
+      "sha256": "5d764f7ee89252ce55ff4ad530f71d64bdecd3e7454705299a783ba97b9083f1"
+    },
+    "android/tests/vendor/android-jni/LICENSE": {
+      "bytes": 11358,
+      "mode": "0644",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "android/tests/vendor/android-jni/NOTICE": {
+      "bytes": 10695,
+      "mode": "0644",
+      "sha256": "38751245389e1e23f73e6f5384b5cbe7fa972cc4410c5adc9c04b082a0b9561a"
+    },
+    "android/tests/vendor/android-jni/README.md": {
+      "bytes": 684,
+      "mode": "0644",
+      "sha256": "c4936210bd2995788806281698511cd8273243bf350696927a53cf70dc22bb65"
+    },
+    "android/tests/vendor/android-jni/UPSTREAM.json": {
+      "bytes": 440,
+      "mode": "0644",
+      "sha256": "7a50d4f4505d86ee106afeacb9dce552adfdc4568ae2b08282ae81a2f76901fd"
+    },
+    "android/tests/vendor/android-jni/jni.h": {
+      "bytes": 52385,
+      "mode": "0644",
+      "sha256": "2a3cea5e4306872202592406593f6465f07b848d75ed03ad07e2936479867f0a"
+    },
+    "android/tests/width_regression.py": {
+      "bytes": 4812,
+      "mode": "0644",
+      "sha256": "1d4e9be8bb37df9c2c21d9f0865c63b53376e5205acf87f2bf48281e39b724bd"
+    },
+    "android/toolchain.lock.json": {
+      "bytes": 532,
+      "mode": "0644",
+      "sha256": "d708d5c42efc2e29deb1d31c5f282abf8ec1840927d5595b90f4564cb9cdcf70"
+    },
+    "android/tools/a06_acceptance.py": {
+      "bytes": 3168,
+      "mode": "0644",
+      "sha256": "b7f99a6deed5485e899bd218114ae28d5a1f5ff6537f31d025891b1e8cd0a102"
+    },
+    "android/tools/a06_hardware.py": {
+      "bytes": 1490,
+      "mode": "0644",
+      "sha256": "7ac608c52472d5a0a0b2fedd74b4354e2835f815e81b8687a80935ceae9e5a05"
+    },
+    "android/tools/a06_regression.py": {
+      "bytes": 3249,
+      "mode": "0644",
+      "sha256": "2894ca9495914cd689deb1ff00b1f3436041d0f3fe4321fabdf5820fd07e8649"
+    },
+    "android/tools/a07_acceptance.py": {
+      "bytes": 10178,
+      "mode": "0644",
+      "sha256": "abcea0527d757544832993deaa4e383eb1816f16ae433d4597f1b8722b484540"
+    },
+    "android/tools/a07_evidence.py": {
+      "bytes": 8630,
+      "mode": "0644",
+      "sha256": "213e8c81efa8ec4d5f8fdf22ad8d62908474c1737639788707662ebc74539e1b"
+    },
+    "android/tools/a07_hardware.py": {
+      "bytes": 2062,
+      "mode": "0644",
+      "sha256": "64d43a430dcd32a89c7211f73ebdd90658839194197c0c39c235aa28cf9aec18"
+    },
+    "android/tools/a07_regression.py": {
+      "bytes": 1984,
+      "mode": "0644",
+      "sha256": "cbc99d430ef3485fd9887049de28430d993cfe9ae350ac98c6e13e3eca0fc0a8"
+    },
+    "android/tools/a08_acceptance.py": {
+      "bytes": 7397,
+      "mode": "0644",
+      "sha256": "3a56eab0abf0c815e2cf5e712217fa7a48322b620a67c3131155842beeb6968f"
+    },
+    "android/tools/a08_regression.py": {
+      "bytes": 2316,
+      "mode": "0644",
+      "sha256": "6261e90de7c1334c206bbc9049b1ff14508bd113025a4b927c1bfb8791a1627d"
+    },
+    "android/tools/a09_acceptance.py": {
+      "bytes": 5940,
+      "mode": "0644",
+      "sha256": "00ecf0c945d3862a05e252e1a8c99cd6e178ab1d003168f6ad8473d1ea096923"
+    },
+    "android/tools/a09_regression.py": {
+      "bytes": 2013,
+      "mode": "0644",
+      "sha256": "3223df3b8247215972a82dfc07e1f98a80aa0e51a01040c52f29d7c61303af8b"
+    },
+    "android/tools/a10_acceptance.py": {
+      "bytes": 5921,
+      "mode": "0644",
+      "sha256": "91cd9003b8141ba23264eea88382414e22138676ab9b6538662958f330f713e8"
+    },
+    "android/tools/a10_regression.py": {
+      "bytes": 2288,
+      "mode": "0644",
+      "sha256": "800c6e410f6f3fc97eb5fb38386512cda8c0560c1d19dbba0098e6c0d8605020"
+    },
+    "android/tools/a11_acceptance.py": {
+      "bytes": 6029,
+      "mode": "0644",
+      "sha256": "a4e15db15f0d74c1f015c02665e4c81fc142230b80ab8ae3f1f7f1ba179f87f6"
+    },
+    "android/tools/a11_regression.py": {
+      "bytes": 2294,
+      "mode": "0644",
+      "sha256": "08aa48cd2ff698ef08858fb1f671106786876500ac379e4ad7f71c8d21f2f5cd"
+    },
+    "android/tools/a12_acceptance.py": {
+      "bytes": 6053,
+      "mode": "0644",
+      "sha256": "f037d18be7a92ec018d32e0f08a792260a2e853e34a72ff9d119c29fff614451"
+    },
+    "android/tools/a12_regression.py": {
+      "bytes": 2295,
+      "mode": "0644",
+      "sha256": "6129a2cd0ff30f3ad24e0d68b3d5247a7d724cd809a4f98b43587e42f89840f7"
+    },
+    "android/tools/a13_acceptance.py": {
+      "bytes": 7962,
+      "mode": "0644",
+      "sha256": "53829416074d1f0e2345433116eff118be22621582f9f5307cc7ec60c9c80b81"
+    },
+    "android/tools/a13_regression.py": {
+      "bytes": 2293,
+      "mode": "0644",
+      "sha256": "976f556f8bc3931acf97ec949053d554da0dab8b6ca9ab0f294dfcc7c835f48a"
+    },
+    "android/tools/a17_android_matrix.py": {
+      "bytes": 3087,
+      "mode": "0644",
+      "sha256": "74337d85223ee9eb7959e62009a0db44a6e67a8e4d7b3e8a97995158c0064396"
+    },
+    "android/tools/a17_bundle_negatives.py": {
+      "bytes": 2239,
+      "mode": "0644",
+      "sha256": "0a489c5cdff5266c0a302ac348060efb8b605f06e4e7c54ff800d6f09f6e9558"
+    },
+    "android/tools/build_demo.py": {
+      "bytes": 3995,
+      "mode": "0644",
+      "sha256": "3978f26e9acfadb5b483efe3d4af3a27cb554af6bc29cd985a8578ba200593d8"
+    },
+    "android/tools/build_ndk_corpus.py": {
+      "bytes": 10895,
+      "mode": "0644",
+      "sha256": "bd3354eb5a9fac3b47b2ab1ae731a70e73db3e0a27b28ace2fe9f06d2389f654"
+    },
+    "android/tools/build_stack_provider.py": {
+      "bytes": 2773,
+      "mode": "0644",
+      "sha256": "d2ee4e39952791255925053e2aacdbbc8318a0f907cf834e3c7b83be386b5312"
+    },
+    "android/tools/check_architecture.py": {
+      "bytes": 3515,
+      "mode": "0644",
+      "sha256": "4035457af1515f0d9c2ff1b9ee9bf4b2675c19e85252d23c29b7fed9eb2267f3"
+    },
+    "android/tools/context_bundle.py": {
+      "bytes": 10119,
+      "mode": "0644",
+      "sha256": "024ff979663a906c6108ce607917241d40e00237e1123f7f10265f2312fdbd04"
+    },
+    "android/tools/context_regression.py": {
+      "bytes": 2015,
+      "mode": "0644",
+      "sha256": "70ff248c0b8a363a3084bcf88c55ca3baea8bb955dc3ff8747c8cbfad5520acc"
+    },
+    "android/tools/device_preflight.py": {
+      "bytes": 2742,
+      "mode": "0644",
+      "sha256": "f48b17372ce5b9d1fb31eda57413e36511a3c2342d47bb7457cf70ee99140d2b"
+    },
+    "android/tools/generate_dispatch_layout.py": {
+      "bytes": 2296,
+      "mode": "0644",
+      "sha256": "71c67c79a1aaac2a64f25ae79909216a32dd5287ceda69935b70545e33353ea2"
+    },
+    "android/tools/generate_field_codec.py": {
+      "bytes": 5131,
+      "mode": "0644",
+      "sha256": "4e0452535fe7321f4c9c77027bdb20f346c7642418dbf7ed4d2e7c97bbdf54bd"
+    },
+    "android/tools/inject_stack_guard.py": {
+      "bytes": 1464,
+      "mode": "0644",
+      "sha256": "bbaa93a369e57ecb205d66722378857be1cbde1332e9733bcdf8f912420b8d3a"
+    },
+    "android/tools/ndk_environment.py": {
+      "bytes": 5834,
+      "mode": "0644",
+      "sha256": "99456abeb2384f75d98e619a92b117cbc4a718d1d800e29bf56da507547b0ac4"
+    },
+    "android/tools/open_source.py": {
+      "bytes": 16998,
+      "mode": "0644",
+      "sha256": "33bb6a984b1388dc35802974a4798de1bec69f60f03dacbfdde803ad6ff28597"
+    },
+    "android/tools/product.py": {
+      "bytes": 5827,
+      "mode": "0644",
+      "sha256": "28d488e128432f2250e32b3822042435ab4f613c4b85c54ccd0dd4ec7e36c367"
+    },
+    "android/tools/protect_call_lab.py": {
+      "bytes": 18478,
+      "mode": "0644",
+      "sha256": "7e395a6e8e0737db10f15b0f90338d188be3f8cc24832c82eda193bab574c5e6"
+    },
+    "android/tools/public_regression.py": {
+      "bytes": 5669,
+      "mode": "0644",
+      "sha256": "b1169a9cd39b52c05d1021b63d658df13dcb937331fad6c21090c2f3d39a1032"
+    },
+    "android/tools/regenerate_runtime.py": {
+      "bytes": 4390,
+      "mode": "0644",
+      "sha256": "40721695e4b516a05c772c5ce6d3216b495f78be6080f7ecac82ac56df4174d3"
+    },
+    "android/tools/release_audit.py": {
+      "bytes": 2504,
+      "mode": "0644",
+      "sha256": "13382fb1b50c6e9cfd605bca45ac863ca23273a3146a3b463fdf2702826a383d"
+    },
+    "android/tools/release_bundle.py": {
+      "bytes": 15507,
+      "mode": "0644",
+      "sha256": "f6e4077749b9ffb342d55c450185e547a2ae9110739ce7fcb377899b6253fe44"
+    },
+    "android/tools/remaining_regression.py": {
+      "bytes": 2750,
+      "mode": "0644",
+      "sha256": "dea8b877642dc849deff5531e9c7bdc74e8e2e77995ea0334110dec01e334f6b"
+    },
+    "android/tools/runtime_roles.py": {
+      "bytes": 2034,
+      "mode": "0644",
+      "sha256": "3ef86147e1d32bb1023dfb3034fad8ba09a77ae31bc86ab4f7486d24c9126e0b"
+    },
+    "android/tools/start_emulator.ps1": {
+      "bytes": 2304,
+      "mode": "0644",
+      "sha256": "7878473c13997657fd8e614ce5e37e49e4b5d4d88b1b0fa9e5690c0e59a70e81"
+    },
+    "android/tools/tool_paths.py": {
+      "bytes": 937,
+      "mode": "0644",
+      "sha256": "7d149015092685b8607ee38ce3132232e7326850555e7f96ea98e74cb6687b0f"
+    },
+    "android/unwind.py": {
+      "bytes": 11292,
+      "mode": "0644",
+      "sha256": "ec8a9e0c2fef5cb5ce8c8aef146721fdc8c46a43d2b4303a63d32f09f47bc437"
+    },
+    "android/vendor/myvmp/CHANGES.md": {
+      "bytes": 726,
+      "mode": "0644",
+      "sha256": "3645cac21b14bee08644b2887ce98c4e884deadc6b46ab79cc52b8e0156fe0d9"
+    },
+    "android/vendor/myvmp/LICENSE": {
+      "bytes": 35147,
+      "mode": "0644",
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+    },
+    "android/vendor/myvmp/NOTICE": {
+      "bytes": 412,
+      "mode": "0644",
+      "sha256": "9a668923d5c39aef2a84445502493e98605a7d395ec9b156ecb4dd1fbb03f72d"
+    },
+    "android/vendor/myvmp/PATCHES.json": {
+      "bytes": 22323,
+      "mode": "0644",
+      "sha256": "450f19690b1387e70b521b7f8529d87de295c004b88abdf6cd75c9a4f2afde2a"
+    },
+    "android/vendor/myvmp/UPSTREAM.json": {
+      "bytes": 756,
+      "mode": "0644",
+      "sha256": "68e5896a8f8175afd336982e138cba7616ca20fb891c7bead02a829bb640033d"
+    },
+    "android/vendor/myvmp/VERSION": {
+      "bytes": 6,
+      "mode": "0644",
+      "sha256": "e9dd8507f4bf0c6f42458e41aea833ad0bd3f6127272335eee9bf4d58541ed67"
+    },
+    "android/vendor/myvmp/docs/research.md": {
+      "bytes": 7344,
+      "mode": "0644",
+      "sha256": "50dbf606f3915d89bc40107983fdcc4b66a55671f8d6e74196d5ef270f1af377"
+    },
+    "android/vendor/myvmp/docs/zh-CN/research.md": {
+      "bytes": 5132,
+      "mode": "0644",
+      "sha256": "189d385d69757028ca51d0914a0c5abee9d86902064b14da17b82fa0912c09b8"
+    },
+    "android/vendor/myvmp/include/myvmp/arm32/decoder.hpp": {
+      "bytes": 1271,
+      "mode": "0644",
+      "sha256": "6b3574d622016c63081885f16198978cfaba1c33b1d8e3d194048309199d085c"
+    },
+    "android/vendor/myvmp/include/myvmp/arm64/decoder.hpp": {
+      "bytes": 4287,
+      "mode": "0644",
+      "sha256": "de40ee2400eafc93d49512fd165289689151703766b21308965d1db5c82fcd15"
+    },
+    "android/vendor/myvmp/include/myvmp/bytecode/bytecode.hpp": {
+      "bytes": 15350,
+      "mode": "0644",
+      "sha256": "ccaa7c10316810dc73608f46f636dcf5157eb4d7b1ccafdf8416766d93dde801"
+    },
+    "android/vendor/myvmp/include/myvmp/elf/elf.hpp": {
+      "bytes": 2882,
+      "mode": "0644",
+      "sha256": "b0b83646b03416d16a55de733e17d3326d18c75c5bbefb9fd21b1423eb455504"
+    },
+    "android/vendor/myvmp/include/myvmp/elf/patch_plan.hpp": {
+      "bytes": 754,
+      "mode": "0644",
+      "sha256": "402405299124cf2eebd29dc85f6a6cda279f6a61732144af997113b40ff1af69"
+    },
+    "android/vendor/myvmp/include/myvmp/ir/analysis.hpp": {
+      "bytes": 3112,
+      "mode": "0644",
+      "sha256": "cf95af11acd2d38e6ede87f89ca40810ef6420290c737cb062b36c23e1539370"
+    },
+    "android/vendor/myvmp/include/myvmp/ir/ir.hpp": {
+      "bytes": 15931,
+      "mode": "0644",
+      "sha256": "361c6faa4feaeeeb6aa73b27c47c9d9e43c71c1d40cc416eedfcf19309cbfce5"
+    },
+    "android/vendor/myvmp/include/myvmp/ir/vector.hpp": {
+      "bytes": 4078,
+      "mode": "0644",
+      "sha256": "5ed393487245d54ef429feda4a4decac4d3d472bfc637293ecf5655ee09a56b7"
+    },
+    "android/vendor/myvmp/include/myvmp/patch/aarch64_trampoline.hpp": {
+      "bytes": 514,
+      "mode": "0644",
+      "sha256": "b9735dbd4e78836eea1e71d3733937c0c9352d72fb8812a5e40ff41420beca83"
+    },
+    "android/vendor/myvmp/include/myvmp/patch/arm32_trampoline.hpp": {
+      "bytes": 265,
+      "mode": "0644",
+      "sha256": "6364b39e4f043bee2e88758335db8b4452e718caa4256c74b101ea5b9c38116b"
+    },
+    "android/vendor/myvmp/include/myvmp/patch/elf_writer.hpp": {
+      "bytes": 1398,
+      "mode": "0644",
+      "sha256": "40d60e77c4b9221877cdc47b0e3d298e606e6d945dea1887ab08d0d55a4edffd"
+    },
+    "android/vendor/myvmp/include/myvmp/patch/pc_relative.hpp": {
+      "bytes": 795,
+      "mode": "0644",
+      "sha256": "bc2df9573d5a8fa3121a30b7c93c67ddb07d0fced4b8cf08ff8da334d77b1b8a"
+    },
+    "android/vendor/myvmp/include/myvmp/patch/riscv64_trampoline.hpp": {
+      "bytes": 506,
+      "mode": "0644",
+      "sha256": "97eea551b9dbfa546eea84949de8740d96f460f358e1308b4b5945f61776763c"
+    },
+    "android/vendor/myvmp/include/myvmp/protect/aarch64.hpp": {
+      "bytes": 1295,
+      "mode": "0644",
+      "sha256": "572a2fb1a58b53f5bc6fa345f83a2375f524e75017433546e6c7025788c083ef"
+    },
+    "android/vendor/myvmp/include/myvmp/protect/arm32.hpp": {
+      "bytes": 738,
+      "mode": "0644",
+      "sha256": "32c97e341e2310670aa63463e0111c7e24fd47a4df00172400292b135b9a306a"
+    },
+    "android/vendor/myvmp/include/myvmp/protect/common.hpp": {
+      "bytes": 818,
+      "mode": "0644",
+      "sha256": "8046fdcdab16091e1591f26a209bd2a34b34045542b20adb50c7f6279e850747"
+    },
+    "android/vendor/myvmp/include/myvmp/protect/riscv64.hpp": {
+      "bytes": 740,
+      "mode": "0644",
+      "sha256": "a5f2281cd5a4ad89bde87ef706e9fef9135b615df0b35fb41ae02f45a3ba5ee0"
+    },
+    "android/vendor/myvmp/include/myvmp/protect/sidecar.hpp": {
+      "bytes": 787,
+      "mode": "0644",
+      "sha256": "b222e1769761cce0a9c7993688737e49e51fdfd3acb002bc2363a5ff4742d0a0"
+    },
+    "android/vendor/myvmp/include/myvmp/riscv64/decoder.hpp": {
+      "bytes": 1630,
+      "mode": "0644",
+      "sha256": "9ac54385f768d3193029659fd24f06619b9ce6eb564a8dd9cb6378445bd9aaf2"
+    },
+    "android/vendor/myvmp/include/myvmp/runtime/aarch64.hpp": {
+      "bytes": 2109,
+      "mode": "0644",
+      "sha256": "c3529d321d3bee2f8e96a2d01ecd97627cdd90ed0df890c1fca43fbdcec01de7"
+    },
+    "android/vendor/myvmp/include/myvmp/runtime/aarch64_blob.inc": {
+      "bytes": 82024,
+      "mode": "0644",
+      "sha256": "dcbea9b9b6dfba95941ad06f5f8b53114c47e4f1c7585cc2d58c3144f07d50c3"
+    },
+    "android/vendor/myvmp/include/myvmp/runtime/aarch64_layout.inc": {
+      "bytes": 4865,
+      "mode": "0644",
+      "sha256": "8ecd8c3bb09df0a66a7f5ce5de76f2902f9233b43fb953387c53923b3e0bc098"
+    },
+    "android/vendor/myvmp/include/myvmp/runtime/aarch64_r0_t1_blob.inc": {
+      "bytes": 82228,
+      "mode": "0644",
+      "sha256": "a167dc188719cbb8f07122ecb37f9e1a8bbbf2ae67402fc07ac46fbf3d6ca761"
+    },
+    "android/vendor/myvmp/include/myvmp/runtime/aarch64_r0_t1_layout.inc": {
+      "bytes": 4865,
+      "mode": "0644",
+      "sha256": "0bbd20f4efb7a1126eeb70344e5787e64524b19b84b72993d466f235c4abc376"
+    },
+    "android/vendor/myvmp/include/myvmp/runtime/aarch64_r1_t0_blob.inc": {
+      "bytes": 82024,
+      "mode": "0644",
+      "sha256": "dc338d0a19add9cc54d38ce6d69b914df60cb55ea755bd85748c161b639b9d80"
+    },
+    "android/vendor/myvmp/include/myvmp/runtime/aarch64_r1_t0_layout.inc": {
+      "bytes": 4865,
+      "mode": "0644",
+      "sha256": "8ecd8c3bb09df0a66a7f5ce5de76f2902f9233b43fb953387c53923b3e0bc098"
+    },
+    "android/vendor/myvmp/include/myvmp/runtime/aarch64_r1_t1_blob.inc": {
+      "bytes": 82228,
+      "mode": "0644",
+      "sha256": "c2e202203e80b72197b6159180c43b07592f660fcedbccdfc0627c09f7ba544c"
+    },
+    "android/vendor/myvmp/include/myvmp/runtime/aarch64_r1_t1_layout.inc": {
+      "bytes": 4865,
+      "mode": "0644",
+      "sha256": "0bbd20f4efb7a1126eeb70344e5787e64524b19b84b72993d466f235c4abc376"
+    },
+    "android/vendor/myvmp/include/myvmp/runtime/aarch64_r2_t0_blob.inc": {
+      "bytes": 82024,
+      "mode": "0644",
+      "sha256": "3abc3e2ff77e1de60932c501bca96bf7f99af69c71f69b041f534c92281f3c53"
+    },
+    "android/vendor/myvmp/include/myvmp/runtime/aarch64_r2_t0_layout.inc": {
+      "bytes": 4865,
+      "mode": "0644",
+      "sha256": "8ecd8c3bb09df0a66a7f5ce5de76f2902f9233b43fb953387c53923b3e0bc098"
+    },
+    "android/vendor/myvmp/include/myvmp/runtime/aarch64_r2_t1_blob.inc": {
+      "bytes": 82228,
+      "mode": "0644",
+      "sha256": "6ad4579e09fe3c9ab966048805c0e356cfee9fea9007d5c4f66e74b59807ae37"
+    },
+    "android/vendor/myvmp/include/myvmp/runtime/aarch64_r2_t1_layout.inc": {
+      "bytes": 4865,
+      "mode": "0644",
+      "sha256": "0bbd20f4efb7a1126eeb70344e5787e64524b19b84b72993d466f235c4abc376"
+    },
+    "android/vendor/myvmp/include/myvmp/runtime/aarch64_r3_t0_blob.inc": {
+      "bytes": 82024,
+      "mode": "0644",
+      "sha256": "3f9094718fe55fa7a34af1db023343ea7af2c9a5ea5fc724f92baa372c83bb80"
+    },
+    "android/vendor/myvmp/include/myvmp/runtime/aarch64_r3_t0_layout.inc": {
+      "bytes": 4865,
+      "mode": "0644",
+      "sha256": "8ecd8c3bb09df0a66a7f5ce5de76f2902f9233b43fb953387c53923b3e0bc098"
+    },
+    "android/vendor/myvmp/include/myvmp/runtime/aarch64_r3_t1_blob.inc": {
+      "bytes": 82228,
+      "mode": "0644",
+      "sha256": "1402718fab6335e00978281732b3b87db81aabe2880fe3d5fd0c379c5debb553"
+    },
+    "android/vendor/myvmp/include/myvmp/runtime/aarch64_r3_t1_layout.inc": {
+      "bytes": 4865,
+      "mode": "0644",
+      "sha256": "0bbd20f4efb7a1126eeb70344e5787e64524b19b84b72993d466f235c4abc376"
+    },
+    "android/vendor/myvmp/include/myvmp/runtime/arm32.hpp": {
+      "bytes": 662,
+      "mode": "0644",
+      "sha256": "614f2ba0acf187d84118957057716b87fb87a5eb485d1da0353293b5c17cd610"
+    },
+    "android/vendor/myvmp/include/myvmp/runtime/arm32_blob.inc": {
+      "bytes": 15136,
+      "mode": "0644",
+      "sha256": "bcdcada874d5bef5505af06efcdf0f37fce61af15f4dc94b7a67396f7fafca0f"
+    },
+    "android/vendor/myvmp/include/myvmp/runtime/format.hpp": {
+      "bytes": 528,
+      "mode": "0644",
+      "sha256": "4762dab66748d4e68951c52033ee92ee1425cc6db04385c45aea77fc29c3f6eb"
+    },
+    "android/vendor/myvmp/include/myvmp/runtime/profile_tables.hpp": {
+      "bytes": 531,
+      "mode": "0644",
+      "sha256": "40f27d01e935c0cddcdd0b559066fe3333adf2543b21eb77927e0f7be8a8f3f0"
+    },
+    "android/vendor/myvmp/include/myvmp/runtime/riscv64.hpp": {
+      "bytes": 672,
+      "mode": "0644",
+      "sha256": "8b5b5e0b20b2bf89de219e867061f4763ca97ea5e96a7764344e98d85fe92414"
+    },
+    "android/vendor/myvmp/include/myvmp/runtime/riscv64_blob.inc": {
+      "bytes": 19418,
+      "mode": "0644",
+      "sha256": "2a4aadd713494956920537eed2f563b9aca289936578ee3f6ce0f05ccd1baee1"
+    },
+    "android/vendor/myvmp/include/myvmp/runtime/state_bridge.hpp": {
+      "bytes": 651,
+      "mode": "0644",
+      "sha256": "ac1b44b6e780bd7e42fe468a4c0c3e6c91503aa07ee42cae828079a4e2031920"
+    },
+    "android/vendor/myvmp/include/myvmp/vm/multi_vm.hpp": {
+      "bytes": 3602,
+      "mode": "0644",
+      "sha256": "bdb5152808892e1710604c74802391860711393d33292e5c5f0ff6f76463e94f"
+    },
+    "android/vendor/myvmp/include/myvmp/vm/state_encoding.hpp": {
+      "bytes": 2619,
+      "mode": "0644",
+      "sha256": "08d95c53decabe3cbedaca994ee19e1f3b04d1702e103d83f99b4fb773b217fe"
+    },
+    "android/vendor/myvmp/include/myvmp/vm/vm.hpp": {
+      "bytes": 1459,
+      "mode": "0644",
+      "sha256": "908e60ddc076f8a48d5a1ba26a2264b397a79b256571ec11c0451d769da95a70"
+    },
+    "android/vendor/myvmp/include/myvmp/vmisa/function_isa.hpp": {
+      "bytes": 2121,
+      "mode": "0644",
+      "sha256": "21fb4cb5b233253b44b73e75b65851d8cb98c12bb69a5751458a50ab558e1105"
+    },
+    "android/vendor/myvmp/include/myvmp/vmisa/superoperator.hpp": {
+      "bytes": 1556,
+      "mode": "0644",
+      "sha256": "3135f33102d71f03ba6ce49915086c5f6800f029ca4fd97c04e8cbf72af18bdf"
+    },
+    "android/vendor/myvmp/runtime/aarch64_codec_constants.inc": {
+      "bytes": 592,
+      "mode": "0644",
+      "sha256": "584b81e24b9b46f0dcba3bc3f618e896beca0e1ae205b378385834fe0fbb3093"
+    },
+    "android/vendor/myvmp/runtime/aarch64_dispatch_constants.inc": {
+      "bytes": 239,
+      "mode": "0644",
+      "sha256": "1463e89537176005455a467cba19b5f50ad5cf521819d5c42dbaa0fc80ec0dff"
+    },
+    "android/vendor/myvmp/runtime/aarch64_field_codec.inc": {
+      "bytes": 1518,
+      "mode": "0644",
+      "sha256": "c17b842a615b9973c38c15f024f5033a2ab8d8d194e274841e93725221977555"
+    },
+    "android/vendor/myvmp/runtime/aarch64_state_bridge.inc": {
+      "bytes": 4263,
+      "mode": "0644",
+      "sha256": "a081e98f7cbdb2ab200729cb88eb959969a410faa8a5677f691ef4f45f964808"
+    },
+    "android/vendor/myvmp/runtime/aarch64_vm.S": {
+      "bytes": 71964,
+      "mode": "0644",
+      "sha256": "c027dd55536a9235963078a719185f1c917d3c5a9ac8c62485c325f2de236112"
+    },
+    "android/vendor/myvmp/runtime/arm32_vm.S": {
+      "bytes": 13755,
+      "mode": "0644",
+      "sha256": "2fd0fe1428ef388e7d2c41c3a198b29df2982711bad78766de02830bec28c2c1"
+    },
+    "android/vendor/myvmp/runtime/riscv64_vm.S": {
+      "bytes": 14892,
+      "mode": "0644",
+      "sha256": "adcde6cf50941a4ee34d3b278ae4d5d4d731c3935516e2e890ca1c9ee25472a5"
+    },
+    "android/vendor/myvmp/src/arm32/decoder.cpp": {
+      "bytes": 15544,
+      "mode": "0644",
+      "sha256": "d2798ead713624730255e60b65493f1428cdd09e5233826911e062a9c5dacd9c"
+    },
+    "android/vendor/myvmp/src/arm64/decoder.cpp": {
+      "bytes": 111965,
+      "mode": "0644",
+      "sha256": "8ec706ff3388f233e768cfadf500b0697131975d33dbdcb1caf0d1a9fc438914"
+    },
+    "android/vendor/myvmp/src/bytecode/bytecode.cpp": {
+      "bytes": 97568,
+      "mode": "0644",
+      "sha256": "ad1edc57a1aefcee3bc8cd205ff8779ec89093f76c46be5134d6cfef920db3fe"
+    },
+    "android/vendor/myvmp/src/elf/elf.cpp": {
+      "bytes": 18279,
+      "mode": "0644",
+      "sha256": "44661f57bc349a3c6985ee38dbec7233f1a2102585b3c69e3e7b16ca8d59a0e6"
+    },
+    "android/vendor/myvmp/src/elf/patch_plan.cpp": {
+      "bytes": 2245,
+      "mode": "0644",
+      "sha256": "324b65627f215efa9e6f4c4fa341ab1b6632f699a44b0fc874b8211022304b6f"
+    },
+    "android/vendor/myvmp/src/ir/analysis.cpp": {
+      "bytes": 23465,
+      "mode": "0644",
+      "sha256": "4f5be10ef6b817627e9c1dc1f71dbd20bac2afba9ad8188cdf9c51efa84cd330"
+    },
+    "android/vendor/myvmp/src/ir/ir.cpp": {
+      "bytes": 51722,
+      "mode": "0644",
+      "sha256": "3e1c5085c092b223906842451408655a5b445112ccdc8be53838f89f1a997366"
+    },
+    "android/vendor/myvmp/src/patch/aarch64_trampoline.cpp": {
+      "bytes": 1064,
+      "mode": "0644",
+      "sha256": "517e1b1e666cba2239a1615ef41d55aef3b8d2dfeba09f119f0ff6921cda79cc"
+    },
+    "android/vendor/myvmp/src/patch/arm32_elf_writer.cpp": {
+      "bytes": 9581,
+      "mode": "0644",
+      "sha256": "d2d9b8e14dc7f16399f5cd549c582296af6db7f3a5b6cf18cf893d7f743dbb27"
+    },
+    "android/vendor/myvmp/src/patch/arm32_trampoline.cpp": {
+      "bytes": 717,
+      "mode": "0644",
+      "sha256": "ee032f7d008f45a101a04d3f3564b458f8e5ec0096bab77ba82ec8b999b79076"
+    },
+    "android/vendor/myvmp/src/patch/elf_writer.cpp": {
+      "bytes": 17819,
+      "mode": "0644",
+      "sha256": "3cb35acad853b8a3c3b1b356a4415a3576185f43f1ed9768d21285bf8f4322c6"
+    },
+    "android/vendor/myvmp/src/patch/riscv64_trampoline.cpp": {
+      "bytes": 1951,
+      "mode": "0644",
+      "sha256": "aadc4908f883bc7d9f0c9b5615642be7962416f9f76eda9e568e1d651dfce880"
+    },
+    "android/vendor/myvmp/src/protect/aarch64.cpp": {
+      "bytes": 11773,
+      "mode": "0644",
+      "sha256": "4ac175461bf993c53ad0d48479409e90f33e753225dbb60949f4a4a27dc837b5"
+    },
+    "android/vendor/myvmp/src/protect/arm32.cpp": {
+      "bytes": 5970,
+      "mode": "0644",
+      "sha256": "913bbad4995bc37908d03988c7f420662fd83ea43f5160dbd913ae710a632451"
+    },
+    "android/vendor/myvmp/src/protect/riscv64.cpp": {
+      "bytes": 5043,
+      "mode": "0644",
+      "sha256": "c64006e0580317f0d1d6dd576df153920481138f3c0191291a5628dc7c92ed55"
+    },
+    "android/vendor/myvmp/src/protect/sidecar.cpp": {
+      "bytes": 4478,
+      "mode": "0644",
+      "sha256": "719e3f1a050d394d8ba2a6dfb4114760b54be45cb77cebcf431655d3f3dfde7e"
+    },
+    "android/vendor/myvmp/src/riscv64/decoder.cpp": {
+      "bytes": 26673,
+      "mode": "0644",
+      "sha256": "09478e5ababdf7657f5ab15de207359607d7e47f86a3a731eabecce8382f3a76"
+    },
+    "android/vendor/myvmp/src/runtime/aarch64.cpp": {
+      "bytes": 32215,
+      "mode": "0644",
+      "sha256": "26ddfa484cefa83f29ccbac4f1848f475986f7f186c873cd7ebd67718bb9e9c5"
+    },
+    "android/vendor/myvmp/src/runtime/arm32.cpp": {
+      "bytes": 9639,
+      "mode": "0644",
+      "sha256": "2d093a3c4218dce672d47ad2e0a5b4599ffd8216f7007a7374536da2a9fcd599"
+    },
+    "android/vendor/myvmp/src/runtime/profile_tables.cpp": {
+      "bytes": 1153,
+      "mode": "0644",
+      "sha256": "9a4910191e29a8004827d1251f298d18fd8044d30c3f437f5ba8535edeee170e"
+    },
+    "android/vendor/myvmp/src/runtime/riscv64.cpp": {
+      "bytes": 9888,
+      "mode": "0644",
+      "sha256": "9f71354d2913f0c21c88619b737381cf2ab245859a09e34c84428375fbe2fd25"
+    },
+    "android/vendor/myvmp/src/vm/multi_vm.cpp": {
+      "bytes": 22374,
+      "mode": "0644",
+      "sha256": "40ebdb9e8f800d0fa2533254a31ee09ccdf579990b5f8f8354cd8fb3692e7317"
+    },
+    "android/vendor/myvmp/src/vm/state_encoding.cpp": {
+      "bytes": 7944,
+      "mode": "0644",
+      "sha256": "36e18f907a2bbf2829f22e31a383fd7c9281f4a3cf25f9d54244ff99a13da72a"
+    },
+    "android/vendor/myvmp/src/vm/vm.cpp": {
+      "bytes": 88118,
+      "mode": "0644",
+      "sha256": "bdfa12b712989b64f6d33ffcf9c578abe5b49cb5ae19f1fc0bf5c3e238d32ad9"
+    },
+    "android/vendor/myvmp/src/vmisa/function_isa.cpp": {
+      "bytes": 21687,
+      "mode": "0644",
+      "sha256": "504863ebdac175360bcd9d61dbabacba7c011616b580a4ef8f71e48624b0035b"
+    },
+    "android/vendor/myvmp/src/vmisa/superoperator.cpp": {
+      "bytes": 6903,
+      "mode": "0644",
+      "sha256": "8a372e8aa046a5eef06f60403f85246644c318b0bea986b669f759948fb55353"
+    },
+    "android/vendor/myvmp/upstream.patch": {
+      "bytes": 914220,
+      "mode": "0644",
+      "sha256": "b18179f6ea34491e083dea7d921e9e7e60ed38b209ec9ef9a8cb3550dca777f0"
+    },
+    "docs/ARCHITECTURE.md": {
+      "bytes": 2044,
+      "mode": "0644",
+      "sha256": "b56f8942b8a5c16aae8aca60634d54a623d45a54855d05c40943351a98542d90"
+    },
+    "docs/BUILD.md": {
+      "bytes": 2493,
+      "mode": "0644",
+      "sha256": "74312946f84914a16be50465862a4e637b8df2ed3f483780ecfbea6a9a7bdf57"
+    },
+    "docs/LICENSING.md": {
+      "bytes": 1665,
+      "mode": "0644",
+      "sha256": "e6a543d5e9aa6b3d56de54a9779ea10ca9aab1263d6953a9d8c443d8d0afc28b"
+    },
+    "docs/RELEASE_CHECKLIST.md": {
+      "bytes": 1296,
+      "mode": "0644",
+      "sha256": "cafc9a28e6ce02250365be7eb869d8776bc73c489c26587471fbd8dc4cdc3d02"
+    },
+    "docs/USAGE.md": {
+      "bytes": 2156,
+      "mode": "0644",
+      "sha256": "78f83a23ee2053d32067918f026d3c8b35f32ed351d0edad4fb02a6cdc339167"
+    },
+    "docs/VALIDATION.md": {
+      "bytes": 2309,
+      "mode": "0644",
+      "sha256": "a09e061628fc17c4e9605b53a6066906a0af6f0ec0176849e20088d4d3fefb64"
+    }
+  },
+  "license": "GPL-3.0-only",
+  "schema": 1,
+  "scope": "standalone Android ARM64 source preview"
+}

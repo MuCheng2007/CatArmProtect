@@ -1,0 +1,14 @@
+{
+  "commit": "03b625498db4ff72f48eade29d3d8f874b3aa2d3",
+  "license": "GPL-3.0-only",
+  "modifications": "CHANGES.md",
+  "modifications_manifest": "PATCHES.json",
+  "modifications_manifest_sha256": "450f19690b1387e70b521b7f8529d87de295c004b88abdf6cd75c9a4f2afde2a",
+  "modified_date": "2026-12-06",
+  "patch": "upstream.patch",
+  "patch_sha256": "b18179f6ea34491e083dea7d921e9e7e60ed38b209ec9ef9a8cb3550dca777f0",
+  "scope": "include, src, runtime; original legal notices/version and research bibliography",
+  "upstream_license_sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+  "upstream_notice_sha256": "9a668923d5c39aef2a84445502493e98605a7d395ec9b156ecb4dd1fbb03f72d",
+  "url": "https://github.com/TephrocactusMYC/myVMP"
+}

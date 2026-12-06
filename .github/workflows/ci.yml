@@ -1,0 +1,43 @@
+name: Android source validation
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      full:
+        description: Run all 45 suites
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - name: Fetch the exact public revision
+        shell: bash
+        run: |
+          git init .
+          git remote add origin "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY"
+          git fetch --no-tags --depth=1 origin "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+      - name: Install build and emulation tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y build-essential python3 cmake qemu-user gcc-aarch64-linux-gnu g++-aarch64-linux-gnu binutils-aarch64-linux-gnu clang-18 llvm-18
+      - name: CMake build and architecture test
+        run: |
+          cmake -S . -B build/cmake -DCMAKE_BUILD_TYPE=Release
+          cmake --build build/cmake -j2
+          ctest --test-dir build/cmake --output-on-failure
+      - name: Check generated runtime
+        run: python3 android/tools/regenerate_runtime.py --llvm /usr/lib/llvm-18/bin --check
+      - name: Execute source-only validation
+        shell: bash
+        env:
+          RUN_FULL: ${{ github.event_name == 'workflow_dispatch' && inputs.full && '1' || '0' }}
+        run: |
+          args=()
+          if [ "$RUN_FULL" = 1 ]; then args+=(--full); fi
+          python3 android/tools/public_regression.py "${args[@]}" --output build/ci-validation
